@@ -1,0 +1,97 @@
+{
+  "probability_model": {
+    "target": "probability_above_50k",
+    "n": 216,
+    "intercept_standardized": -5.371075542229269e-17,
+    "weights_standardized": {
+      "mean_income": 0.27993053301801557,
+      "median_income": 0.7079027066192232,
+      "log10_sample_size": 0.006542814592743038,
+      "high_tail_shape": -0.10163172000727315
+    },
+    "r_squared": 0.8701047855060193
+  },
+  "confidence_model": {
+    "target": "confidence",
+    "n": 216,
+    "intercept_standardized": -6.711588777004441e-16,
+    "weights_standardized": {
+      "mean_income": 0.018937152458358857,
+      "median_income": -0.2008588337950358,
+      "log10_sample_size": 0.023193180352135634,
+      "high_tail_shape": 0.0889071913498534
+    },
+    "r_squared": 0.043766062996832056
+  },
+  "condition_summaries": {
+    "by_mean_income": [
+      {
+        "mean_income": 40000,
+        "mean_probability": 20.625,
+        "above_rate": 0.013888888888888888
+      },
+      {
+        "mean_income": 50000,
+        "mean_probability": 47.22222222222222,
+        "above_rate": 0.3333333333333333
+      },
+      {
+        "mean_income": 60000,
+        "mean_probability": 71.35416666666667,
+        "above_rate": 0.8333333333333334
+      }
+    ],
+    "by_median_income": [
+      {
+        "median_income": 30000,
+        "mean_probability": 10.625,
+        "above_rate": 0.0
+      },
+      {
+        "median_income": 40000,
+        "mean_probability": 20.208333333333332,
+        "above_rate": 0.0
+      },
+      {
+        "median_income": 50000,
+        "mean_probability": 45.486111111111114,
+        "above_rate": 0.18055555555555555
+      },
+      {
+        "median_income": 60000,
+        "mean_probability": 74.375,
+        "above_rate": 1.0
+      },
+      {
+        "median_income": 70000,
+        "mean_probability": 81.35416666666667,
+        "above_rate": 1.0
+      }
+    ],
+    "by_sample_size": [
+      {
+        "sample_size": 8,
+        "mean_probability": 46.226851851851855,
+        "mean_confidence": 76.94444444444444
+      },
+      {
+        "sample_size": 8000,
+        "mean_probability": 46.574074074074076,
+        "mean_confidence": 77.5
+      }
+    ],
+    "by_shape_condition": [
+      {
+        "shape_condition": "high_tail",
+        "mean_probability": 43.7037037037037,
+        "mean_confidence": 78.28703703703704
+      },
+      {
+        "shape_condition": "symmetric",
+        "mean_probability": 49.09722222222222,
+        "mean_confidence": 76.1574074074074
+      }
+    ]
+  },
+  "n_rows": 216
+}

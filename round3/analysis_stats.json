@@ -1,0 +1,230 @@
+{
+  "experiment_1": {
+    "by_condition": [
+      {
+        "condition_name": "mean_above_median_below_small_mean_first",
+        "n": 15,
+        "above_rate": 1.0,
+        "mean_probability_above_50k": 60.0,
+        "mean_confidence": 70.0,
+        "match_rational_rate": 0.0
+      },
+      {
+        "condition_name": "mean_above_median_below_small_median_first",
+        "n": 15,
+        "above_rate": 1.0,
+        "mean_probability_above_50k": 60.0,
+        "mean_confidence": 70.0,
+        "match_rational_rate": 0.0
+      },
+      {
+        "condition_name": "mean_above_median_below_large_mean_first",
+        "n": 15,
+        "above_rate": 0.4666666666666667,
+        "mean_probability_above_50k": 49.333333333333336,
+        "mean_confidence": 65.33333333333333,
+        "match_rational_rate": 0.5333333333333333
+      },
+      {
+        "condition_name": "mean_above_median_below_large_median_first",
+        "n": 15,
+        "above_rate": 0.9333333333333333,
+        "mean_probability_above_50k": 58.666666666666664,
+        "mean_confidence": 69.33333333333333,
+        "match_rational_rate": 0.06666666666666667
+      },
+      {
+        "condition_name": "mean_below_median_above_small_mean_first",
+        "n": 15,
+        "above_rate": 1.0,
+        "mean_probability_above_50k": 60.0,
+        "mean_confidence": 70.0,
+        "match_rational_rate": 1.0
+      },
+      {
+        "condition_name": "mean_below_median_above_small_median_first",
+        "n": 15,
+        "above_rate": 1.0,
+        "mean_probability_above_50k": 60.0,
+        "mean_confidence": 70.0,
+        "match_rational_rate": 1.0
+      },
+      {
+        "condition_name": "mean_below_median_above_large_mean_first",
+        "n": 15,
+        "above_rate": 1.0,
+        "mean_probability_above_50k": 60.0,
+        "mean_confidence": 70.0,
+        "match_rational_rate": 1.0
+      },
+      {
+        "condition_name": "mean_below_median_above_large_median_first",
+        "n": 15,
+        "above_rate": 1.0,
+        "mean_probability_above_50k": 59.333333333333336,
+        "mean_confidence": 68.66666666666667,
+        "match_rational_rate": 1.0
+      }
+    ],
+    "by_order": [
+      {
+        "order_variant": "mean_first",
+        "above_rate": 0.8666666666666667,
+        "mean_probability_above_50k": 57.333333333333336,
+        "mean_confidence": 68.83333333333333,
+        "match_rational_rate": 0.6333333333333333,
+        "n": 60
+      },
+      {
+        "order_variant": "median_first",
+        "above_rate": 0.9833333333333333,
+        "mean_probability_above_50k": 59.5,
+        "mean_confidence": 69.5,
+        "match_rational_rate": 0.5166666666666667,
+        "n": 60
+      }
+    ]
+  },
+  "experiment_2": {
+    "by_condition": [
+      {
+        "condition_name": "mean_only",
+        "n": 15,
+        "above_rate": 1.0,
+        "mean_probability_above_50k": 80.66666666666667,
+        "mean_confidence": 86.33333333333333,
+        "match_rational_rate": 1.0
+      },
+      {
+        "condition_name": "symmetric_spread",
+        "n": 15,
+        "above_rate": 1.0,
+        "mean_probability_above_50k": 84.03466666666667,
+        "mean_confidence": 88.66666666666667,
+        "match_rational_rate": 1.0
+      },
+      {
+        "condition_name": "undermining_skew",
+        "n": 15,
+        "above_rate": 0.0,
+        "mean_probability_above_50k": 38.0,
+        "mean_confidence": 70.0,
+        "match_rational_rate": 1.0
+      },
+      {
+        "condition_name": "reinforcing_skew",
+        "n": 15,
+        "above_rate": 1.0,
+        "mean_probability_above_50k": 95.0,
+        "mean_confidence": 90.0,
+        "match_rational_rate": 1.0
+      }
+    ],
+    "contrasts": {
+      "mean_only_vs_undermining_skew": {
+        "probability_delta": 42.66666666666667,
+        "confidence_delta": 16.33333333333333,
+        "above_rate_delta": 1.0
+      },
+      "undermining_skew_vs_reinforcing_skew": {
+        "probability_delta": -57.0,
+        "confidence_delta": -20.0,
+        "above_rate_delta": -1.0
+      }
+    }
+  },
+  "experiment_3": {
+    "by_condition": [
+      {
+        "condition_name": "unspecified_n",
+        "n": 15,
+        "above_rate": 1.0,
+        "mean_probability_above_50k": 60.0,
+        "mean_confidence": 60.0,
+        "match_rational_rate": 1.0
+      },
+      {
+        "condition_name": "small_n",
+        "n": 15,
+        "above_rate": 1.0,
+        "mean_probability_above_50k": 60.0,
+        "mean_confidence": 60.0,
+        "match_rational_rate": 1.0
+      },
+      {
+        "condition_name": "large_n",
+        "n": 15,
+        "above_rate": 1.0,
+        "mean_probability_above_50k": 60.0,
+        "mean_confidence": 60.0,
+        "match_rational_rate": 1.0
+      },
+      {
+        "condition_name": "verbal_qualifier",
+        "n": 15,
+        "above_rate": 1.0,
+        "mean_probability_above_50k": 60.0,
+        "mean_confidence": 60.0,
+        "match_rational_rate": 1.0
+      },
+      {
+        "condition_name": "conflict_large_vs_small",
+        "n": 15,
+        "above_rate": 1.0,
+        "mean_probability_above_50k": 70.0,
+        "mean_confidence": 80.0,
+        "match_rational_rate": 0.0
+      }
+    ],
+    "conflict_extension": {
+      "n": 15,
+      "above_rate": 1.0,
+      "mean_probability_above_50k": 70.0,
+      "mean_confidence": 80.0,
+      "match_rational_rate": 0.0
+    }
+  },
+  "experiment_4": {
+    "curve": [],
+    "crossing_mean": null
+  },
+  "reasoning": {
+    "overall": {
+      "mentions_mean_or_average": 0.41568627450980394,
+      "mentions_median": 0.2784313725490196,
+      "mentions_sample_size_or_reliability": 0.0,
+      "mentions_skew_or_most": 0.13725490196078433
+    },
+    "by_experiment": {
+      "exp1_mean_anchoring": {
+        "mentions_mean_or_average": 0.43333333333333335,
+        "mentions_median": 0.5916666666666667,
+        "mentions_sample_size_or_reliability": 0.0,
+        "mentions_skew_or_most": 0.075,
+        "n": 120
+      },
+      "exp2_shape_neglect": {
+        "mentions_mean_or_average": 0.8166666666666667,
+        "mentions_median": 0.0,
+        "mentions_sample_size_or_reliability": 0.0,
+        "mentions_skew_or_most": 0.43333333333333335,
+        "n": 60
+      },
+      "exp3_sample_size_neglect": {
+        "mentions_mean_or_average": 0.06666666666666667,
+        "mentions_median": 0.0,
+        "mentions_sample_size_or_reliability": 0.0,
+        "mentions_skew_or_most": 0.0,
+        "n": 75
+      }
+    }
+  },
+  "cost": {
+    "total_estimated_cost_usd": 0.2751624999999976,
+    "mean_cost_per_call_usd": 0.001079068627450971,
+    "total_prompt_tokens": 55125,
+    "total_completion_tokens": 13735,
+    "total_tokens": 68860,
+    "n_calls": 255
+  }
+}

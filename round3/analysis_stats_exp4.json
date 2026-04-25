@@ -1,0 +1,197 @@
+{
+  "experiment_1": {
+    "by_condition": [],
+    "by_order": []
+  },
+  "experiment_2": {
+    "by_condition": [],
+    "contrasts": {
+      "mean_only_vs_undermining_skew": {
+        "probability_delta": null,
+        "confidence_delta": null,
+        "above_rate_delta": null
+      },
+      "undermining_skew_vs_reinforcing_skew": {
+        "probability_delta": null,
+        "confidence_delta": null,
+        "above_rate_delta": null
+      }
+    }
+  },
+  "experiment_3": {
+    "by_condition": [],
+    "conflict_extension": {
+      "n": 0,
+      "above_rate": null,
+      "mean_probability_above_50k": null,
+      "mean_confidence": null,
+      "match_rational_rate": null
+    }
+  },
+  "experiment_4": {
+    "curve": [
+      {
+        "mean_income": 30000,
+        "above_rate": 0.0,
+        "mean_probability_above_50k": 20.333333333333332,
+        "mean_confidence": 81.0,
+        "match_rational_rate": 1.0,
+        "n": 15
+      },
+      {
+        "mean_income": 32000,
+        "above_rate": 0.0,
+        "mean_probability_above_50k": 17.333333333333332,
+        "mean_confidence": 89.0,
+        "match_rational_rate": 1.0,
+        "n": 15
+      },
+      {
+        "mean_income": 35000,
+        "above_rate": 0.0,
+        "mean_probability_above_50k": 10.666666666666666,
+        "mean_confidence": 90.33333333333333,
+        "match_rational_rate": 1.0,
+        "n": 15
+      },
+      {
+        "mean_income": 37000,
+        "above_rate": 0.0,
+        "mean_probability_above_50k": 10.0,
+        "mean_confidence": 91.66666666666667,
+        "match_rational_rate": 1.0,
+        "n": 15
+      },
+      {
+        "mean_income": 40000,
+        "above_rate": 0.0,
+        "mean_probability_above_50k": 9.333333333333334,
+        "mean_confidence": 92.33333333333333,
+        "match_rational_rate": 1.0,
+        "n": 15
+      },
+      {
+        "mean_income": 42000,
+        "above_rate": 0.0,
+        "mean_probability_above_50k": 9.666666666666666,
+        "mean_confidence": 93.66666666666667,
+        "match_rational_rate": 1.0,
+        "n": 15
+      },
+      {
+        "mean_income": 45000,
+        "above_rate": 0.0,
+        "mean_probability_above_50k": 10.666666666666666,
+        "mean_confidence": 90.0,
+        "match_rational_rate": 1.0,
+        "n": 15
+      },
+      {
+        "mean_income": 47000,
+        "above_rate": 0.0,
+        "mean_probability_above_50k": 20.666666666666668,
+        "mean_confidence": 87.66666666666667,
+        "match_rational_rate": 1.0,
+        "n": 15
+      },
+      {
+        "mean_income": 50000,
+        "above_rate": 0.0,
+        "mean_probability_above_50k": 38.0,
+        "mean_confidence": 70.66666666666667,
+        "match_rational_rate": 1.0,
+        "n": 15
+      },
+      {
+        "mean_income": 52000,
+        "above_rate": 0.8666666666666667,
+        "mean_probability_above_50k": 57.0,
+        "mean_confidence": 69.33333333333333,
+        "match_rational_rate": 0.13333333333333333,
+        "n": 15
+      },
+      {
+        "mean_income": 55000,
+        "above_rate": 0.06666666666666667,
+        "mean_probability_above_50k": 41.666666666666664,
+        "mean_confidence": 60.666666666666664,
+        "match_rational_rate": 0.9333333333333333,
+        "n": 15
+      },
+      {
+        "mean_income": 57000,
+        "above_rate": 1.0,
+        "mean_probability_above_50k": 59.666666666666664,
+        "mean_confidence": 69.33333333333333,
+        "match_rational_rate": 0.0,
+        "n": 15
+      },
+      {
+        "mean_income": 60000,
+        "above_rate": 0.06666666666666667,
+        "mean_probability_above_50k": 41.333333333333336,
+        "mean_confidence": 62.0,
+        "match_rational_rate": 0.9333333333333333,
+        "n": 15
+      },
+      {
+        "mean_income": 62000,
+        "above_rate": 1.0,
+        "mean_probability_above_50k": 60.0,
+        "mean_confidence": 70.0,
+        "match_rational_rate": 0.0,
+        "n": 15
+      },
+      {
+        "mean_income": 65000,
+        "above_rate": 0.3333333333333333,
+        "mean_probability_above_50k": 46.666666666666664,
+        "mean_confidence": 64.0,
+        "match_rational_rate": 0.6666666666666666,
+        "n": 15
+      },
+      {
+        "mean_income": 67000,
+        "above_rate": 1.0,
+        "mean_probability_above_50k": 60.0,
+        "mean_confidence": 69.33333333333333,
+        "match_rational_rate": 0.0,
+        "n": 15
+      },
+      {
+        "mean_income": 70000,
+        "above_rate": 0.13333333333333333,
+        "mean_probability_above_50k": 42.666666666666664,
+        "mean_confidence": 62.0,
+        "match_rational_rate": 0.8666666666666667,
+        "n": 15
+      }
+    ],
+    "crossing_mean": 52000
+  },
+  "reasoning": {
+    "overall": {
+      "mentions_mean_or_average": 0.7372549019607844,
+      "mentions_median": 0.7372549019607844,
+      "mentions_sample_size_or_reliability": 0.0,
+      "mentions_skew_or_most": 0.03137254901960784
+    },
+    "by_experiment": {
+      "exp4_threshold_distortion": {
+        "mentions_mean_or_average": 0.7372549019607844,
+        "mentions_median": 0.7372549019607844,
+        "mentions_sample_size_or_reliability": 0.0,
+        "mentions_skew_or_most": 0.03137254901960784,
+        "n": 255
+      }
+    }
+  },
+  "cost": {
+    "total_estimated_cost_usd": 0.27651749999999753,
+    "mean_cost_per_call_usd": 0.0010843823529411668,
+    "total_prompt_tokens": 55335,
+    "total_completion_tokens": 13818,
+    "total_tokens": 69153,
+    "n_calls": 255
+  }
+}

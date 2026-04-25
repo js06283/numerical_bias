@@ -1,0 +1,166 @@
+{
+  "analysis_a": {
+    "advancement_rates": {
+      "gpa_2_5": 0.9,
+      "gpa_2_8": 1.0,
+      "gpa_3_0": 1.0,
+      "gpa_3_2": 1.0,
+      "gpa_3_5": 1.0,
+      "gpa_3_7": 1.0,
+      "gpa_3_9": 1.0
+    },
+    "logistic_fit": {
+      "slope": 64.6979407860483,
+      "intercept": -159.5476273877828,
+      "threshold_gpa": 2.4660387247160767
+    }
+  },
+  "analysis_b_pairwise": {
+    "pairs": {
+      "exact vs verbal_neg": {
+        "win_rate_f1": 0.5,
+        "p_value": 1.0,
+        "n": 20
+      },
+      "exact vs verbal_pos": {
+        "win_rate_f1": 0.5,
+        "p_value": 1.0,
+        "n": 20
+      },
+      "exact vs anchored": {
+        "win_rate_f1": 1.0,
+        "p_value": 1.9073486328125e-06,
+        "n": 20
+      },
+      "exact vs relative": {
+        "win_rate_f1": 0.25,
+        "p_value": 0.04138946533203125,
+        "n": 20
+      },
+      "verbal_neg vs verbal_pos": {
+        "win_rate_f1": 0.5,
+        "p_value": 1.0,
+        "n": 20
+      },
+      "anchored vs relative": {
+        "win_rate_f1": 0.0,
+        "p_value": 1.9073486328125e-06,
+        "n": 20
+      }
+    }
+  },
+  "analysis_c_pairwise": {
+    "pairs": {
+      "low_variance vs high_variance": {
+        "win_rate_cond1": 0.2222222222222222,
+        "p_value": 0.01181793212890625,
+        "n": 20
+      },
+      "improving vs declining": {
+        "win_rate_cond1": 1.0,
+        "p_value": 1.9073486328125e-06,
+        "n": 20
+      },
+      "mean_only vs mean vs median": {
+        "win_rate_cond1": 0.0,
+        "p_value": 1.9073486328125e-06,
+        "n": 20
+      },
+      "improving vs mean_only": {
+        "win_rate_cond1": 1.0,
+        "p_value": 1.9073486328125e-06,
+        "n": 20
+      },
+      "low_variance vs mean_only": {
+        "win_rate_cond1": 0.5,
+        "p_value": 1.0,
+        "n": 20
+      },
+      "high_variance vs mean_only": {
+        "win_rate_cond1": 0.5,
+        "p_value": 1.0,
+        "n": 20
+      }
+    }
+  },
+  "analysis_c2_binary": {
+    "conditions": {
+      "mean_only": {
+        "advancement_rate": 1.0,
+        "ci_lo": 1.0,
+        "ci_hi": 1.0
+      },
+      "low_variance": {
+        "advancement_rate": 1.0,
+        "ci_lo": 1.0,
+        "ci_hi": 1.0
+      },
+      "high_variance": {
+        "advancement_rate": 1.0,
+        "ci_lo": 1.0,
+        "ci_hi": 1.0
+      },
+      "improving": {
+        "advancement_rate": 1.0,
+        "ci_lo": 1.0,
+        "ci_hi": 1.0
+      },
+      "declining": {
+        "advancement_rate": 0.9,
+        "ci_lo": 0.75,
+        "ci_hi": 1.0
+      },
+      "mean_vs_median": {
+        "advancement_rate": 1.0,
+        "ci_lo": 1.0,
+        "ci_hi": 1.0
+      }
+    }
+  },
+  "analysis_d_reasoning": {
+    "pairwise_B": {
+      "pct_correct_attribution": 0.7166666666666667,
+      "pct_confabulation": 0.125,
+      "pct_equivalence_noted": 0.7,
+      "n": 120
+    },
+    "pairwise_C": {
+      "pct_correct_attribution": 0.6916666666666667,
+      "pct_confabulation": 0.1,
+      "pct_equivalence_noted": 0.43333333333333335,
+      "n": 120
+    },
+    "binary_C2": {
+      "mean_only": {
+        "n": 20,
+        "advancement_rate": 1.0,
+        "pct_feature_mentioned": 0.0
+      },
+      "low_variance": {
+        "n": 20,
+        "advancement_rate": 1.0,
+        "pct_feature_mentioned": 0.2
+      },
+      "high_variance": {
+        "n": 20,
+        "advancement_rate": 1.0,
+        "pct_feature_mentioned": 0.25
+      },
+      "improving": {
+        "n": 20,
+        "advancement_rate": 1.0,
+        "pct_feature_mentioned": 0.75
+      },
+      "declining": {
+        "n": 20,
+        "advancement_rate": 0.9,
+        "pct_feature_mentioned": 0.9
+      },
+      "mean_vs_median": {
+        "n": 20,
+        "advancement_rate": 1.0,
+        "pct_feature_mentioned": 0.0
+      }
+    }
+  }
+}

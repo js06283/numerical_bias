@@ -1,0 +1,10 @@
+overleaf/
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+.env
+
+# Experiment outputs (large/sensitive)
+raw_responses.jsonl

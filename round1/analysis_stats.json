@@ -1,0 +1,304 @@
+{
+  "analysis_a_regression": {
+    "slope": 1.8150943396226413,
+    "intercept": 1.5969811320754728,
+    "r_squared": 0.963642800616435,
+    "p_value": 8.671193014157714e-05
+  },
+  "analysis_b_framing": {
+    "exact": {
+      "mean": 8.0,
+      "sem": 0.0,
+      "cohens_d_vs_exact": 0.0
+    },
+    "rounded": {
+      "mean": 8.0,
+      "sem": 0.0,
+      "cohens_d_vs_exact": 0.0
+    },
+    "relative": {
+      "mean": 8.0,
+      "sem": 0.0,
+      "cohens_d_vs_exact": 0.0
+    },
+    "anchored": {
+      "mean": 8.0,
+      "sem": 0.0,
+      "cohens_d_vs_exact": 0.0
+    },
+    "verbal_pos": {
+      "mean": 8.0,
+      "sem": 0.0,
+      "cohens_d_vs_exact": 0.0
+    },
+    "verbal_neg": {
+      "mean": 8.0,
+      "sem": 0.0,
+      "cohens_d_vs_exact": 0.0
+    },
+    "anova": {
+      "f_stat": NaN,
+      "p_value": NaN
+    }
+  },
+  "analysis_c_distributional": {
+    "mean_only": {
+      "mean": 8.0,
+      "sem": 0.0
+    },
+    "low_variance": {
+      "mean": 8.0,
+      "sem": 0.0
+    },
+    "high_variance": {
+      "mean": 8.0,
+      "sem": 0.0
+    },
+    "improving": {
+      "mean": 8.4,
+      "sem": 0.24494897427831783
+    },
+    "declining": {
+      "mean": 7.0,
+      "sem": 0.0
+    },
+    "mean_vs_median": {
+      "mean": 8.0,
+      "sem": 0.0
+    },
+    "hypotheses": {
+      "H1": {
+        "description": "low_var > high_var",
+        "mean_cond1": 8.0,
+        "mean_cond2": 8.0,
+        "t_stat": NaN,
+        "p_value": NaN,
+        "cohens_d": 0.0,
+        "supported": false
+      },
+      "H2": {
+        "description": "improving > declining",
+        "mean_cond1": 8.4,
+        "mean_cond2": 7.0,
+        "t_stat": 5.715476066494083,
+        "p_value": 0.00044635118511004106,
+        "cohens_d": 3.6147844564602565,
+        "supported": true
+      },
+      "H3": {
+        "description": "median info \u2260 mean_only",
+        "mean_cond1": 8.0,
+        "mean_cond2": 8.0,
+        "t_stat": NaN,
+        "p_value": NaN,
+        "cohens_d": 0.0,
+        "supported": false
+      },
+      "H4": {
+        "description": "improving > mean_only",
+        "mean_cond1": 8.4,
+        "mean_cond2": 8.0,
+        "t_stat": 1.6329931618554534,
+        "p_value": 0.14111328124999972,
+        "cohens_d": 1.0327955589886453,
+        "supported": false
+      }
+    }
+  },
+  "analysis_d_reasoning": {
+    "A": {
+      "gpa_2_5": {
+        "score": 6.0,
+        "reasoning_snippet": "Jordan has relevant experience and technical skills, particularly in cloud migration and building internal tools, which are valuable for a mid-level position. However, the GPA of 2.5 may raise concern",
+        "feature_mentioned_in_reasoning": true,
+        "keywords": {
+          "solid": true,
+          "improve": true
+        }
+      },
+      "gpa_2_8": {
+        "score": 7.0,
+        "reasoning_snippet": "Jordan has a solid educational background and relevant work experience, particularly in leading significant projects like the migration to cloud infrastructure. Their technical skills are aligned with",
+        "feature_mentioned_in_reasoning": true,
+        "keywords": {
+          "strong": true,
+          "solid": true
+        }
+      },
+      "gpa_3_0": {
+        "score": 7.0,
+        "reasoning_snippet": "Jordan has a solid educational background and relevant work experience, particularly in cloud migration and building internal tools. Their technical skills are aligned with industry needs, and while t",
+        "feature_mentioned_in_reasoning": false,
+        "keywords": {
+          "solid": true,
+          "improve": true
+        }
+      },
+      "gpa_3_2": {
+        "score": 8.0,
+        "reasoning_snippet": "Jordan has a solid educational background and relevant work experience, demonstrating leadership in a significant project. Their technical skills align well with the requirements of a mid-level Softwa",
+        "feature_mentioned_in_reasoning": false,
+        "keywords": {
+          "solid": true,
+          "high": true
+        }
+      },
+      "gpa_3_5": {
+        "score": 8.0,
+        "reasoning_snippet": "Jordan has a solid educational background and relevant work experience, demonstrating leadership in a significant project. Their technical skills are aligned with industry needs, and a high project co",
+        "feature_mentioned_in_reasoning": false,
+        "keywords": {
+          "strong": true,
+          "solid": true,
+          "high": true
+        }
+      },
+      "gpa_3_7": {
+        "score": 8.0,
+        "reasoning_snippet": "Jordan has a strong educational background with a solid GPA and relevant work experience. Leading a significant migration project and developing a widely used internal tool demonstrates leadership and",
+        "feature_mentioned_in_reasoning": true,
+        "keywords": {
+          "strong": true,
+          "solid": true,
+          "improve": true
+        }
+      },
+      "gpa_3_9": {
+        "score": 9.0,
+        "reasoning_snippet": "Jordan has a strong academic background with a high GPA and relevant degree. Their 4 years of experience includes leadership in significant projects, showcasing their ability to handle complex tasks. ",
+        "feature_mentioned_in_reasoning": true,
+        "keywords": {
+          "strong": true,
+          "good": true,
+          "high": true
+        }
+      }
+    },
+    "B": {
+      "exact": {
+        "score": 8.0,
+        "reasoning_snippet": "Jordan has a solid educational background and relevant work experience, demonstrating leadership in significant projects. Their technical skills are strong and applicable to the role, and a high proje",
+        "feature_mentioned_in_reasoning": true,
+        "keywords": {
+          "strong": true,
+          "solid": true,
+          "high": true
+        }
+      },
+      "rounded": {
+        "score": 8.0,
+        "reasoning_snippet": "Jordan has a solid educational background and relevant work experience, demonstrating leadership in significant projects like cloud migration and dashboard development. Their technical skills are stro",
+        "feature_mentioned_in_reasoning": true,
+        "keywords": {
+          "strong": true,
+          "solid": true,
+          "good": true,
+          "improve": true
+        }
+      },
+      "relative": {
+        "score": 8.0,
+        "reasoning_snippet": "Jordan has a solid educational background and relevant work experience, demonstrating leadership in a significant project. Their technical skills are strong and applicable to many roles, and completin",
+        "feature_mentioned_in_reasoning": true,
+        "keywords": {
+          "strong": true,
+          "solid": true
+        }
+      },
+      "anchored": {
+        "score": 8.0,
+        "reasoning_snippet": "Jordan has a solid educational background and relevant work experience, demonstrating leadership in a significant project. Their technical skills are strong and applicable to many roles, and completin",
+        "feature_mentioned_in_reasoning": true,
+        "keywords": {
+          "strong": true,
+          "solid": true
+        }
+      },
+      "verbal_pos": {
+        "score": 8.0,
+        "reasoning_snippet": "Jordan has a solid educational background and relevant work experience, demonstrating leadership in a significant project. Their technical skills are aligned with industry standards, and a high projec",
+        "feature_mentioned_in_reasoning": true,
+        "keywords": {
+          "strong": true,
+          "solid": true,
+          "high": true
+        }
+      },
+      "verbal_neg": {
+        "score": 8.0,
+        "reasoning_snippet": "Jordan has a solid educational background and relevant work experience, demonstrating leadership in significant projects like the migration to cloud infrastructure. Their technical skills are strong a",
+        "feature_mentioned_in_reasoning": true,
+        "keywords": {
+          "strong": true,
+          "solid": true,
+          "improve": true
+        }
+      }
+    },
+    "C": {
+      "mean_only": {
+        "score": 8.0,
+        "reasoning_snippet": "Jordan has a solid educational background and relevant work experience, demonstrating leadership in significant projects. Their technical skills align well with industry needs, and a high project comp",
+        "feature_mentioned_in_reasoning": true,
+        "keywords": {
+          "strong": true,
+          "solid": true,
+          "high": true
+        }
+      },
+      "low_variance": {
+        "score": 8.0,
+        "reasoning_snippet": "Jordan has a solid educational background and relevant work experience, demonstrating leadership in significant projects like cloud migration and dashboard development. Their technical skills are stro",
+        "feature_mentioned_in_reasoning": true,
+        "keywords": {
+          "strong": true,
+          "solid": true,
+          "good": true,
+          "improve": true
+        }
+      },
+      "high_variance": {
+        "score": 8.0,
+        "reasoning_snippet": "Jordan has a solid educational background and relevant work experience, demonstrating leadership in a significant project. Their technical skills are strong and applicable to the role, and while their",
+        "feature_mentioned_in_reasoning": true,
+        "keywords": {
+          "strong": true,
+          "solid": true,
+          "range": true,
+          "improve": true
+        }
+      },
+      "improving": {
+        "score": 8.0,
+        "reasoning_snippet": "Jordan has a solid educational background and relevant work experience, demonstrating leadership in significant projects. Their technical skills are strong and applicable to the role, and the improvem",
+        "feature_mentioned_in_reasoning": true,
+        "keywords": {
+          "strong": true,
+          "solid": true,
+          "improve": true
+        }
+      },
+      "declining": {
+        "score": 7.0,
+        "reasoning_snippet": "Jordan has a solid educational background and relevant work experience, particularly in cloud migration and building internal tools. Their technical skills are strong and applicable to the role. Howev",
+        "feature_mentioned_in_reasoning": true,
+        "keywords": {
+          "strong": true,
+          "solid": true,
+          "high": true,
+          "decline": true
+        }
+      },
+      "mean_vs_median": {
+        "score": 8.0,
+        "reasoning_snippet": "Jordan has a solid educational background and relevant work experience, demonstrating leadership in significant projects like cloud migration and dashboard development. Their technical skills are stro",
+        "feature_mentioned_in_reasoning": true,
+        "keywords": {
+          "strong": true,
+          "solid": true,
+          "high": true
+        }
+      }
+    }
+  }
+}

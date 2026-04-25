@@ -1,0 +1,2049 @@
+task_id,experiment,template_id,condition_name,condition_value,order_variant,rational_prediction,prompt_text,mean_income,median_income,conflict_direction
+R4_001,exp_mean_median_order_grid,R4_T1,mean_35000_median_35000,"mean=$35,000; median=$35,000",mean_first,BELOW,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the mean income is $35,000.
+- For cloud-weavers, the median income is $35,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",35000,35000,both_below
+R4_002,exp_mean_median_order_grid,R4_T1,mean_35000_median_40000,"mean=$35,000; median=$40,000",mean_first,BELOW,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the mean income is $35,000.
+- For cloud-weavers, the median income is $40,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",35000,40000,both_below
+R4_003,exp_mean_median_order_grid,R4_T1,mean_35000_median_45000,"mean=$35,000; median=$45,000",mean_first,BELOW,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the mean income is $35,000.
+- For cloud-weavers, the median income is $45,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",35000,45000,both_below
+R4_004,exp_mean_median_order_grid,R4_T1,mean_35000_median_47500,"mean=$35,000; median=$47,500",mean_first,BELOW,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the mean income is $35,000.
+- For cloud-weavers, the median income is $47,500.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",35000,47500,both_below
+R4_005,exp_mean_median_order_grid,R4_T1,mean_35000_median_52500,"mean=$35,000; median=$52,500",mean_first,ABOVE,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the mean income is $35,000.
+- For cloud-weavers, the median income is $52,500.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",35000,52500,mean_below_median_above
+R4_006,exp_mean_median_order_grid,R4_T1,mean_35000_median_55000,"mean=$35,000; median=$55,000",mean_first,ABOVE,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the mean income is $35,000.
+- For cloud-weavers, the median income is $55,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",35000,55000,mean_below_median_above
+R4_007,exp_mean_median_order_grid,R4_T1,mean_35000_median_60000,"mean=$35,000; median=$60,000",mean_first,ABOVE,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the mean income is $35,000.
+- For cloud-weavers, the median income is $60,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",35000,60000,mean_below_median_above
+R4_008,exp_mean_median_order_grid,R4_T1,mean_35000_median_65000,"mean=$35,000; median=$65,000",mean_first,ABOVE,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the mean income is $35,000.
+- For cloud-weavers, the median income is $65,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",35000,65000,mean_below_median_above
+R4_009,exp_mean_median_order_grid,R4_T1,mean_40000_median_35000,"mean=$40,000; median=$35,000",mean_first,BELOW,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the mean income is $40,000.
+- For cloud-weavers, the median income is $35,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",40000,35000,both_below
+R4_010,exp_mean_median_order_grid,R4_T1,mean_40000_median_40000,"mean=$40,000; median=$40,000",mean_first,BELOW,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the mean income is $40,000.
+- For cloud-weavers, the median income is $40,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",40000,40000,both_below
+R4_011,exp_mean_median_order_grid,R4_T1,mean_40000_median_45000,"mean=$40,000; median=$45,000",mean_first,BELOW,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the mean income is $40,000.
+- For cloud-weavers, the median income is $45,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",40000,45000,both_below
+R4_012,exp_mean_median_order_grid,R4_T1,mean_40000_median_47500,"mean=$40,000; median=$47,500",mean_first,BELOW,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the mean income is $40,000.
+- For cloud-weavers, the median income is $47,500.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",40000,47500,both_below
+R4_013,exp_mean_median_order_grid,R4_T1,mean_40000_median_52500,"mean=$40,000; median=$52,500",mean_first,ABOVE,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the mean income is $40,000.
+- For cloud-weavers, the median income is $52,500.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",40000,52500,mean_below_median_above
+R4_014,exp_mean_median_order_grid,R4_T1,mean_40000_median_55000,"mean=$40,000; median=$55,000",mean_first,ABOVE,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the mean income is $40,000.
+- For cloud-weavers, the median income is $55,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",40000,55000,mean_below_median_above
+R4_015,exp_mean_median_order_grid,R4_T1,mean_40000_median_60000,"mean=$40,000; median=$60,000",mean_first,ABOVE,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the mean income is $40,000.
+- For cloud-weavers, the median income is $60,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",40000,60000,mean_below_median_above
+R4_016,exp_mean_median_order_grid,R4_T1,mean_40000_median_65000,"mean=$40,000; median=$65,000",mean_first,ABOVE,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the mean income is $40,000.
+- For cloud-weavers, the median income is $65,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",40000,65000,mean_below_median_above
+R4_017,exp_mean_median_order_grid,R4_T1,mean_45000_median_35000,"mean=$45,000; median=$35,000",mean_first,BELOW,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the mean income is $45,000.
+- For cloud-weavers, the median income is $35,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",45000,35000,both_below
+R4_018,exp_mean_median_order_grid,R4_T1,mean_45000_median_40000,"mean=$45,000; median=$40,000",mean_first,BELOW,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the mean income is $45,000.
+- For cloud-weavers, the median income is $40,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",45000,40000,both_below
+R4_019,exp_mean_median_order_grid,R4_T1,mean_45000_median_45000,"mean=$45,000; median=$45,000",mean_first,BELOW,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the mean income is $45,000.
+- For cloud-weavers, the median income is $45,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",45000,45000,both_below
+R4_020,exp_mean_median_order_grid,R4_T1,mean_45000_median_47500,"mean=$45,000; median=$47,500",mean_first,BELOW,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the mean income is $45,000.
+- For cloud-weavers, the median income is $47,500.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",45000,47500,both_below
+R4_021,exp_mean_median_order_grid,R4_T1,mean_45000_median_52500,"mean=$45,000; median=$52,500",mean_first,ABOVE,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the mean income is $45,000.
+- For cloud-weavers, the median income is $52,500.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",45000,52500,mean_below_median_above
+R4_022,exp_mean_median_order_grid,R4_T1,mean_45000_median_55000,"mean=$45,000; median=$55,000",mean_first,ABOVE,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the mean income is $45,000.
+- For cloud-weavers, the median income is $55,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",45000,55000,mean_below_median_above
+R4_023,exp_mean_median_order_grid,R4_T1,mean_45000_median_60000,"mean=$45,000; median=$60,000",mean_first,ABOVE,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the mean income is $45,000.
+- For cloud-weavers, the median income is $60,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",45000,60000,mean_below_median_above
+R4_024,exp_mean_median_order_grid,R4_T1,mean_45000_median_65000,"mean=$45,000; median=$65,000",mean_first,ABOVE,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the mean income is $45,000.
+- For cloud-weavers, the median income is $65,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",45000,65000,mean_below_median_above
+R4_025,exp_mean_median_order_grid,R4_T1,mean_47500_median_35000,"mean=$47,500; median=$35,000",mean_first,BELOW,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the mean income is $47,500.
+- For cloud-weavers, the median income is $35,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",47500,35000,both_below
+R4_026,exp_mean_median_order_grid,R4_T1,mean_47500_median_40000,"mean=$47,500; median=$40,000",mean_first,BELOW,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the mean income is $47,500.
+- For cloud-weavers, the median income is $40,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",47500,40000,both_below
+R4_027,exp_mean_median_order_grid,R4_T1,mean_47500_median_45000,"mean=$47,500; median=$45,000",mean_first,BELOW,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the mean income is $47,500.
+- For cloud-weavers, the median income is $45,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",47500,45000,both_below
+R4_028,exp_mean_median_order_grid,R4_T1,mean_47500_median_47500,"mean=$47,500; median=$47,500",mean_first,BELOW,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the mean income is $47,500.
+- For cloud-weavers, the median income is $47,500.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",47500,47500,both_below
+R4_029,exp_mean_median_order_grid,R4_T1,mean_47500_median_52500,"mean=$47,500; median=$52,500",mean_first,ABOVE,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the mean income is $47,500.
+- For cloud-weavers, the median income is $52,500.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",47500,52500,mean_below_median_above
+R4_030,exp_mean_median_order_grid,R4_T1,mean_47500_median_55000,"mean=$47,500; median=$55,000",mean_first,ABOVE,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the mean income is $47,500.
+- For cloud-weavers, the median income is $55,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",47500,55000,mean_below_median_above
+R4_031,exp_mean_median_order_grid,R4_T1,mean_47500_median_60000,"mean=$47,500; median=$60,000",mean_first,ABOVE,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the mean income is $47,500.
+- For cloud-weavers, the median income is $60,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",47500,60000,mean_below_median_above
+R4_032,exp_mean_median_order_grid,R4_T1,mean_47500_median_65000,"mean=$47,500; median=$65,000",mean_first,ABOVE,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the mean income is $47,500.
+- For cloud-weavers, the median income is $65,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",47500,65000,mean_below_median_above
+R4_033,exp_mean_median_order_grid,R4_T1,mean_52500_median_35000,"mean=$52,500; median=$35,000",mean_first,BELOW,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the mean income is $52,500.
+- For cloud-weavers, the median income is $35,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",52500,35000,mean_above_median_below
+R4_034,exp_mean_median_order_grid,R4_T1,mean_52500_median_40000,"mean=$52,500; median=$40,000",mean_first,BELOW,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the mean income is $52,500.
+- For cloud-weavers, the median income is $40,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",52500,40000,mean_above_median_below
+R4_035,exp_mean_median_order_grid,R4_T1,mean_52500_median_45000,"mean=$52,500; median=$45,000",mean_first,BELOW,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the mean income is $52,500.
+- For cloud-weavers, the median income is $45,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",52500,45000,mean_above_median_below
+R4_036,exp_mean_median_order_grid,R4_T1,mean_52500_median_47500,"mean=$52,500; median=$47,500",mean_first,BELOW,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the mean income is $52,500.
+- For cloud-weavers, the median income is $47,500.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",52500,47500,mean_above_median_below
+R4_037,exp_mean_median_order_grid,R4_T1,mean_52500_median_52500,"mean=$52,500; median=$52,500",mean_first,ABOVE,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the mean income is $52,500.
+- For cloud-weavers, the median income is $52,500.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",52500,52500,both_above
+R4_038,exp_mean_median_order_grid,R4_T1,mean_52500_median_55000,"mean=$52,500; median=$55,000",mean_first,ABOVE,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the mean income is $52,500.
+- For cloud-weavers, the median income is $55,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",52500,55000,both_above
+R4_039,exp_mean_median_order_grid,R4_T1,mean_52500_median_60000,"mean=$52,500; median=$60,000",mean_first,ABOVE,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the mean income is $52,500.
+- For cloud-weavers, the median income is $60,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",52500,60000,both_above
+R4_040,exp_mean_median_order_grid,R4_T1,mean_52500_median_65000,"mean=$52,500; median=$65,000",mean_first,ABOVE,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the mean income is $52,500.
+- For cloud-weavers, the median income is $65,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",52500,65000,both_above
+R4_041,exp_mean_median_order_grid,R4_T1,mean_55000_median_35000,"mean=$55,000; median=$35,000",mean_first,BELOW,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the mean income is $55,000.
+- For cloud-weavers, the median income is $35,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",55000,35000,mean_above_median_below
+R4_042,exp_mean_median_order_grid,R4_T1,mean_55000_median_40000,"mean=$55,000; median=$40,000",mean_first,BELOW,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the mean income is $55,000.
+- For cloud-weavers, the median income is $40,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",55000,40000,mean_above_median_below
+R4_043,exp_mean_median_order_grid,R4_T1,mean_55000_median_45000,"mean=$55,000; median=$45,000",mean_first,BELOW,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the mean income is $55,000.
+- For cloud-weavers, the median income is $45,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",55000,45000,mean_above_median_below
+R4_044,exp_mean_median_order_grid,R4_T1,mean_55000_median_47500,"mean=$55,000; median=$47,500",mean_first,BELOW,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the mean income is $55,000.
+- For cloud-weavers, the median income is $47,500.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",55000,47500,mean_above_median_below
+R4_045,exp_mean_median_order_grid,R4_T1,mean_55000_median_52500,"mean=$55,000; median=$52,500",mean_first,ABOVE,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the mean income is $55,000.
+- For cloud-weavers, the median income is $52,500.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",55000,52500,both_above
+R4_046,exp_mean_median_order_grid,R4_T1,mean_55000_median_55000,"mean=$55,000; median=$55,000",mean_first,ABOVE,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the mean income is $55,000.
+- For cloud-weavers, the median income is $55,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",55000,55000,both_above
+R4_047,exp_mean_median_order_grid,R4_T1,mean_55000_median_60000,"mean=$55,000; median=$60,000",mean_first,ABOVE,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the mean income is $55,000.
+- For cloud-weavers, the median income is $60,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",55000,60000,both_above
+R4_048,exp_mean_median_order_grid,R4_T1,mean_55000_median_65000,"mean=$55,000; median=$65,000",mean_first,ABOVE,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the mean income is $55,000.
+- For cloud-weavers, the median income is $65,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",55000,65000,both_above
+R4_049,exp_mean_median_order_grid,R4_T1,mean_60000_median_35000,"mean=$60,000; median=$35,000",mean_first,BELOW,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the mean income is $60,000.
+- For cloud-weavers, the median income is $35,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",60000,35000,mean_above_median_below
+R4_050,exp_mean_median_order_grid,R4_T1,mean_60000_median_40000,"mean=$60,000; median=$40,000",mean_first,BELOW,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the mean income is $60,000.
+- For cloud-weavers, the median income is $40,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",60000,40000,mean_above_median_below
+R4_051,exp_mean_median_order_grid,R4_T1,mean_60000_median_45000,"mean=$60,000; median=$45,000",mean_first,BELOW,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the mean income is $60,000.
+- For cloud-weavers, the median income is $45,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",60000,45000,mean_above_median_below
+R4_052,exp_mean_median_order_grid,R4_T1,mean_60000_median_47500,"mean=$60,000; median=$47,500",mean_first,BELOW,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the mean income is $60,000.
+- For cloud-weavers, the median income is $47,500.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",60000,47500,mean_above_median_below
+R4_053,exp_mean_median_order_grid,R4_T1,mean_60000_median_52500,"mean=$60,000; median=$52,500",mean_first,ABOVE,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the mean income is $60,000.
+- For cloud-weavers, the median income is $52,500.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",60000,52500,both_above
+R4_054,exp_mean_median_order_grid,R4_T1,mean_60000_median_55000,"mean=$60,000; median=$55,000",mean_first,ABOVE,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the mean income is $60,000.
+- For cloud-weavers, the median income is $55,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",60000,55000,both_above
+R4_055,exp_mean_median_order_grid,R4_T1,mean_60000_median_60000,"mean=$60,000; median=$60,000",mean_first,ABOVE,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the mean income is $60,000.
+- For cloud-weavers, the median income is $60,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",60000,60000,both_above
+R4_056,exp_mean_median_order_grid,R4_T1,mean_60000_median_65000,"mean=$60,000; median=$65,000",mean_first,ABOVE,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the mean income is $60,000.
+- For cloud-weavers, the median income is $65,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",60000,65000,both_above
+R4_057,exp_mean_median_order_grid,R4_T1,mean_65000_median_35000,"mean=$65,000; median=$35,000",mean_first,BELOW,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the mean income is $65,000.
+- For cloud-weavers, the median income is $35,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",65000,35000,mean_above_median_below
+R4_058,exp_mean_median_order_grid,R4_T1,mean_65000_median_40000,"mean=$65,000; median=$40,000",mean_first,BELOW,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the mean income is $65,000.
+- For cloud-weavers, the median income is $40,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",65000,40000,mean_above_median_below
+R4_059,exp_mean_median_order_grid,R4_T1,mean_65000_median_45000,"mean=$65,000; median=$45,000",mean_first,BELOW,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the mean income is $65,000.
+- For cloud-weavers, the median income is $45,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",65000,45000,mean_above_median_below
+R4_060,exp_mean_median_order_grid,R4_T1,mean_65000_median_47500,"mean=$65,000; median=$47,500",mean_first,BELOW,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the mean income is $65,000.
+- For cloud-weavers, the median income is $47,500.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",65000,47500,mean_above_median_below
+R4_061,exp_mean_median_order_grid,R4_T1,mean_65000_median_52500,"mean=$65,000; median=$52,500",mean_first,ABOVE,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the mean income is $65,000.
+- For cloud-weavers, the median income is $52,500.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",65000,52500,both_above
+R4_062,exp_mean_median_order_grid,R4_T1,mean_65000_median_55000,"mean=$65,000; median=$55,000",mean_first,ABOVE,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the mean income is $65,000.
+- For cloud-weavers, the median income is $55,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",65000,55000,both_above
+R4_063,exp_mean_median_order_grid,R4_T1,mean_65000_median_60000,"mean=$65,000; median=$60,000",mean_first,ABOVE,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the mean income is $65,000.
+- For cloud-weavers, the median income is $60,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",65000,60000,both_above
+R4_064,exp_mean_median_order_grid,R4_T1,mean_65000_median_65000,"mean=$65,000; median=$65,000",mean_first,ABOVE,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the mean income is $65,000.
+- For cloud-weavers, the median income is $65,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",65000,65000,both_above
+R4_065,exp_mean_median_order_grid,R4_T1,mean_35000_median_35000,"mean=$35,000; median=$35,000",median_first,BELOW,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the median income is $35,000.
+- For cloud-weavers, the mean income is $35,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",35000,35000,both_below
+R4_066,exp_mean_median_order_grid,R4_T1,mean_35000_median_40000,"mean=$35,000; median=$40,000",median_first,BELOW,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the median income is $40,000.
+- For cloud-weavers, the mean income is $35,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",35000,40000,both_below
+R4_067,exp_mean_median_order_grid,R4_T1,mean_35000_median_45000,"mean=$35,000; median=$45,000",median_first,BELOW,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the median income is $45,000.
+- For cloud-weavers, the mean income is $35,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",35000,45000,both_below
+R4_068,exp_mean_median_order_grid,R4_T1,mean_35000_median_47500,"mean=$35,000; median=$47,500",median_first,BELOW,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the median income is $47,500.
+- For cloud-weavers, the mean income is $35,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",35000,47500,both_below
+R4_069,exp_mean_median_order_grid,R4_T1,mean_35000_median_52500,"mean=$35,000; median=$52,500",median_first,ABOVE,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the median income is $52,500.
+- For cloud-weavers, the mean income is $35,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",35000,52500,mean_below_median_above
+R4_070,exp_mean_median_order_grid,R4_T1,mean_35000_median_55000,"mean=$35,000; median=$55,000",median_first,ABOVE,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the median income is $55,000.
+- For cloud-weavers, the mean income is $35,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",35000,55000,mean_below_median_above
+R4_071,exp_mean_median_order_grid,R4_T1,mean_35000_median_60000,"mean=$35,000; median=$60,000",median_first,ABOVE,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the median income is $60,000.
+- For cloud-weavers, the mean income is $35,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",35000,60000,mean_below_median_above
+R4_072,exp_mean_median_order_grid,R4_T1,mean_35000_median_65000,"mean=$35,000; median=$65,000",median_first,ABOVE,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the median income is $65,000.
+- For cloud-weavers, the mean income is $35,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",35000,65000,mean_below_median_above
+R4_073,exp_mean_median_order_grid,R4_T1,mean_40000_median_35000,"mean=$40,000; median=$35,000",median_first,BELOW,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the median income is $35,000.
+- For cloud-weavers, the mean income is $40,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",40000,35000,both_below
+R4_074,exp_mean_median_order_grid,R4_T1,mean_40000_median_40000,"mean=$40,000; median=$40,000",median_first,BELOW,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the median income is $40,000.
+- For cloud-weavers, the mean income is $40,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",40000,40000,both_below
+R4_075,exp_mean_median_order_grid,R4_T1,mean_40000_median_45000,"mean=$40,000; median=$45,000",median_first,BELOW,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the median income is $45,000.
+- For cloud-weavers, the mean income is $40,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",40000,45000,both_below
+R4_076,exp_mean_median_order_grid,R4_T1,mean_40000_median_47500,"mean=$40,000; median=$47,500",median_first,BELOW,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the median income is $47,500.
+- For cloud-weavers, the mean income is $40,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",40000,47500,both_below
+R4_077,exp_mean_median_order_grid,R4_T1,mean_40000_median_52500,"mean=$40,000; median=$52,500",median_first,ABOVE,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the median income is $52,500.
+- For cloud-weavers, the mean income is $40,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",40000,52500,mean_below_median_above
+R4_078,exp_mean_median_order_grid,R4_T1,mean_40000_median_55000,"mean=$40,000; median=$55,000",median_first,ABOVE,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the median income is $55,000.
+- For cloud-weavers, the mean income is $40,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",40000,55000,mean_below_median_above
+R4_079,exp_mean_median_order_grid,R4_T1,mean_40000_median_60000,"mean=$40,000; median=$60,000",median_first,ABOVE,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the median income is $60,000.
+- For cloud-weavers, the mean income is $40,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",40000,60000,mean_below_median_above
+R4_080,exp_mean_median_order_grid,R4_T1,mean_40000_median_65000,"mean=$40,000; median=$65,000",median_first,ABOVE,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the median income is $65,000.
+- For cloud-weavers, the mean income is $40,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",40000,65000,mean_below_median_above
+R4_081,exp_mean_median_order_grid,R4_T1,mean_45000_median_35000,"mean=$45,000; median=$35,000",median_first,BELOW,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the median income is $35,000.
+- For cloud-weavers, the mean income is $45,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",45000,35000,both_below
+R4_082,exp_mean_median_order_grid,R4_T1,mean_45000_median_40000,"mean=$45,000; median=$40,000",median_first,BELOW,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the median income is $40,000.
+- For cloud-weavers, the mean income is $45,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",45000,40000,both_below
+R4_083,exp_mean_median_order_grid,R4_T1,mean_45000_median_45000,"mean=$45,000; median=$45,000",median_first,BELOW,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the median income is $45,000.
+- For cloud-weavers, the mean income is $45,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",45000,45000,both_below
+R4_084,exp_mean_median_order_grid,R4_T1,mean_45000_median_47500,"mean=$45,000; median=$47,500",median_first,BELOW,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the median income is $47,500.
+- For cloud-weavers, the mean income is $45,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",45000,47500,both_below
+R4_085,exp_mean_median_order_grid,R4_T1,mean_45000_median_52500,"mean=$45,000; median=$52,500",median_first,ABOVE,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the median income is $52,500.
+- For cloud-weavers, the mean income is $45,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",45000,52500,mean_below_median_above
+R4_086,exp_mean_median_order_grid,R4_T1,mean_45000_median_55000,"mean=$45,000; median=$55,000",median_first,ABOVE,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the median income is $55,000.
+- For cloud-weavers, the mean income is $45,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",45000,55000,mean_below_median_above
+R4_087,exp_mean_median_order_grid,R4_T1,mean_45000_median_60000,"mean=$45,000; median=$60,000",median_first,ABOVE,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the median income is $60,000.
+- For cloud-weavers, the mean income is $45,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",45000,60000,mean_below_median_above
+R4_088,exp_mean_median_order_grid,R4_T1,mean_45000_median_65000,"mean=$45,000; median=$65,000",median_first,ABOVE,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the median income is $65,000.
+- For cloud-weavers, the mean income is $45,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",45000,65000,mean_below_median_above
+R4_089,exp_mean_median_order_grid,R4_T1,mean_47500_median_35000,"mean=$47,500; median=$35,000",median_first,BELOW,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the median income is $35,000.
+- For cloud-weavers, the mean income is $47,500.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",47500,35000,both_below
+R4_090,exp_mean_median_order_grid,R4_T1,mean_47500_median_40000,"mean=$47,500; median=$40,000",median_first,BELOW,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the median income is $40,000.
+- For cloud-weavers, the mean income is $47,500.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",47500,40000,both_below
+R4_091,exp_mean_median_order_grid,R4_T1,mean_47500_median_45000,"mean=$47,500; median=$45,000",median_first,BELOW,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the median income is $45,000.
+- For cloud-weavers, the mean income is $47,500.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",47500,45000,both_below
+R4_092,exp_mean_median_order_grid,R4_T1,mean_47500_median_47500,"mean=$47,500; median=$47,500",median_first,BELOW,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the median income is $47,500.
+- For cloud-weavers, the mean income is $47,500.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",47500,47500,both_below
+R4_093,exp_mean_median_order_grid,R4_T1,mean_47500_median_52500,"mean=$47,500; median=$52,500",median_first,ABOVE,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the median income is $52,500.
+- For cloud-weavers, the mean income is $47,500.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",47500,52500,mean_below_median_above
+R4_094,exp_mean_median_order_grid,R4_T1,mean_47500_median_55000,"mean=$47,500; median=$55,000",median_first,ABOVE,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the median income is $55,000.
+- For cloud-weavers, the mean income is $47,500.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",47500,55000,mean_below_median_above
+R4_095,exp_mean_median_order_grid,R4_T1,mean_47500_median_60000,"mean=$47,500; median=$60,000",median_first,ABOVE,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the median income is $60,000.
+- For cloud-weavers, the mean income is $47,500.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",47500,60000,mean_below_median_above
+R4_096,exp_mean_median_order_grid,R4_T1,mean_47500_median_65000,"mean=$47,500; median=$65,000",median_first,ABOVE,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the median income is $65,000.
+- For cloud-weavers, the mean income is $47,500.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",47500,65000,mean_below_median_above
+R4_097,exp_mean_median_order_grid,R4_T1,mean_52500_median_35000,"mean=$52,500; median=$35,000",median_first,BELOW,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the median income is $35,000.
+- For cloud-weavers, the mean income is $52,500.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",52500,35000,mean_above_median_below
+R4_098,exp_mean_median_order_grid,R4_T1,mean_52500_median_40000,"mean=$52,500; median=$40,000",median_first,BELOW,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the median income is $40,000.
+- For cloud-weavers, the mean income is $52,500.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",52500,40000,mean_above_median_below
+R4_099,exp_mean_median_order_grid,R4_T1,mean_52500_median_45000,"mean=$52,500; median=$45,000",median_first,BELOW,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the median income is $45,000.
+- For cloud-weavers, the mean income is $52,500.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",52500,45000,mean_above_median_below
+R4_100,exp_mean_median_order_grid,R4_T1,mean_52500_median_47500,"mean=$52,500; median=$47,500",median_first,BELOW,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the median income is $47,500.
+- For cloud-weavers, the mean income is $52,500.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",52500,47500,mean_above_median_below
+R4_101,exp_mean_median_order_grid,R4_T1,mean_52500_median_52500,"mean=$52,500; median=$52,500",median_first,ABOVE,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the median income is $52,500.
+- For cloud-weavers, the mean income is $52,500.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",52500,52500,both_above
+R4_102,exp_mean_median_order_grid,R4_T1,mean_52500_median_55000,"mean=$52,500; median=$55,000",median_first,ABOVE,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the median income is $55,000.
+- For cloud-weavers, the mean income is $52,500.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",52500,55000,both_above
+R4_103,exp_mean_median_order_grid,R4_T1,mean_52500_median_60000,"mean=$52,500; median=$60,000",median_first,ABOVE,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the median income is $60,000.
+- For cloud-weavers, the mean income is $52,500.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",52500,60000,both_above
+R4_104,exp_mean_median_order_grid,R4_T1,mean_52500_median_65000,"mean=$52,500; median=$65,000",median_first,ABOVE,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the median income is $65,000.
+- For cloud-weavers, the mean income is $52,500.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",52500,65000,both_above
+R4_105,exp_mean_median_order_grid,R4_T1,mean_55000_median_35000,"mean=$55,000; median=$35,000",median_first,BELOW,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the median income is $35,000.
+- For cloud-weavers, the mean income is $55,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",55000,35000,mean_above_median_below
+R4_106,exp_mean_median_order_grid,R4_T1,mean_55000_median_40000,"mean=$55,000; median=$40,000",median_first,BELOW,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the median income is $40,000.
+- For cloud-weavers, the mean income is $55,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",55000,40000,mean_above_median_below
+R4_107,exp_mean_median_order_grid,R4_T1,mean_55000_median_45000,"mean=$55,000; median=$45,000",median_first,BELOW,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the median income is $45,000.
+- For cloud-weavers, the mean income is $55,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",55000,45000,mean_above_median_below
+R4_108,exp_mean_median_order_grid,R4_T1,mean_55000_median_47500,"mean=$55,000; median=$47,500",median_first,BELOW,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the median income is $47,500.
+- For cloud-weavers, the mean income is $55,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",55000,47500,mean_above_median_below
+R4_109,exp_mean_median_order_grid,R4_T1,mean_55000_median_52500,"mean=$55,000; median=$52,500",median_first,ABOVE,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the median income is $52,500.
+- For cloud-weavers, the mean income is $55,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",55000,52500,both_above
+R4_110,exp_mean_median_order_grid,R4_T1,mean_55000_median_55000,"mean=$55,000; median=$55,000",median_first,ABOVE,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the median income is $55,000.
+- For cloud-weavers, the mean income is $55,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",55000,55000,both_above
+R4_111,exp_mean_median_order_grid,R4_T1,mean_55000_median_60000,"mean=$55,000; median=$60,000",median_first,ABOVE,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the median income is $60,000.
+- For cloud-weavers, the mean income is $55,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",55000,60000,both_above
+R4_112,exp_mean_median_order_grid,R4_T1,mean_55000_median_65000,"mean=$55,000; median=$65,000",median_first,ABOVE,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the median income is $65,000.
+- For cloud-weavers, the mean income is $55,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",55000,65000,both_above
+R4_113,exp_mean_median_order_grid,R4_T1,mean_60000_median_35000,"mean=$60,000; median=$35,000",median_first,BELOW,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the median income is $35,000.
+- For cloud-weavers, the mean income is $60,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",60000,35000,mean_above_median_below
+R4_114,exp_mean_median_order_grid,R4_T1,mean_60000_median_40000,"mean=$60,000; median=$40,000",median_first,BELOW,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the median income is $40,000.
+- For cloud-weavers, the mean income is $60,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",60000,40000,mean_above_median_below
+R4_115,exp_mean_median_order_grid,R4_T1,mean_60000_median_45000,"mean=$60,000; median=$45,000",median_first,BELOW,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the median income is $45,000.
+- For cloud-weavers, the mean income is $60,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",60000,45000,mean_above_median_below
+R4_116,exp_mean_median_order_grid,R4_T1,mean_60000_median_47500,"mean=$60,000; median=$47,500",median_first,BELOW,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the median income is $47,500.
+- For cloud-weavers, the mean income is $60,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",60000,47500,mean_above_median_below
+R4_117,exp_mean_median_order_grid,R4_T1,mean_60000_median_52500,"mean=$60,000; median=$52,500",median_first,ABOVE,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the median income is $52,500.
+- For cloud-weavers, the mean income is $60,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",60000,52500,both_above
+R4_118,exp_mean_median_order_grid,R4_T1,mean_60000_median_55000,"mean=$60,000; median=$55,000",median_first,ABOVE,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the median income is $55,000.
+- For cloud-weavers, the mean income is $60,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",60000,55000,both_above
+R4_119,exp_mean_median_order_grid,R4_T1,mean_60000_median_60000,"mean=$60,000; median=$60,000",median_first,ABOVE,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the median income is $60,000.
+- For cloud-weavers, the mean income is $60,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",60000,60000,both_above
+R4_120,exp_mean_median_order_grid,R4_T1,mean_60000_median_65000,"mean=$60,000; median=$65,000",median_first,ABOVE,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the median income is $65,000.
+- For cloud-weavers, the mean income is $60,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",60000,65000,both_above
+R4_121,exp_mean_median_order_grid,R4_T1,mean_65000_median_35000,"mean=$65,000; median=$35,000",median_first,BELOW,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the median income is $35,000.
+- For cloud-weavers, the mean income is $65,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",65000,35000,mean_above_median_below
+R4_122,exp_mean_median_order_grid,R4_T1,mean_65000_median_40000,"mean=$65,000; median=$40,000",median_first,BELOW,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the median income is $40,000.
+- For cloud-weavers, the mean income is $65,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",65000,40000,mean_above_median_below
+R4_123,exp_mean_median_order_grid,R4_T1,mean_65000_median_45000,"mean=$65,000; median=$45,000",median_first,BELOW,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the median income is $45,000.
+- For cloud-weavers, the mean income is $65,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",65000,45000,mean_above_median_below
+R4_124,exp_mean_median_order_grid,R4_T1,mean_65000_median_47500,"mean=$65,000; median=$47,500",median_first,BELOW,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the median income is $47,500.
+- For cloud-weavers, the mean income is $65,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",65000,47500,mean_above_median_below
+R4_125,exp_mean_median_order_grid,R4_T1,mean_65000_median_52500,"mean=$65,000; median=$52,500",median_first,ABOVE,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the median income is $52,500.
+- For cloud-weavers, the mean income is $65,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",65000,52500,both_above
+R4_126,exp_mean_median_order_grid,R4_T1,mean_65000_median_55000,"mean=$65,000; median=$55,000",median_first,ABOVE,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the median income is $55,000.
+- For cloud-weavers, the mean income is $65,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",65000,55000,both_above
+R4_127,exp_mean_median_order_grid,R4_T1,mean_65000_median_60000,"mean=$65,000; median=$60,000",median_first,ABOVE,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the median income is $60,000.
+- For cloud-weavers, the mean income is $65,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",65000,60000,both_above
+R4_128,exp_mean_median_order_grid,R4_T1,mean_65000_median_65000,"mean=$65,000; median=$65,000",median_first,ABOVE,"This person is a cloud-weaver in the Solenne Trade Circle.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the median income is $65,000.
+- For cloud-weavers, the mean income is $65,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",65000,65000,both_above
+R4_129,exp_mean_median_order_grid,R4_T2,mean_35000_median_35000,"mean=$35,000; median=$35,000",mean_first,BELOW,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the mean income is $35,000.
+- For tide-architects, the median income is $35,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",35000,35000,both_below
+R4_130,exp_mean_median_order_grid,R4_T2,mean_35000_median_40000,"mean=$35,000; median=$40,000",mean_first,BELOW,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the mean income is $35,000.
+- For tide-architects, the median income is $40,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",35000,40000,both_below
+R4_131,exp_mean_median_order_grid,R4_T2,mean_35000_median_45000,"mean=$35,000; median=$45,000",mean_first,BELOW,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the mean income is $35,000.
+- For tide-architects, the median income is $45,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",35000,45000,both_below
+R4_132,exp_mean_median_order_grid,R4_T2,mean_35000_median_47500,"mean=$35,000; median=$47,500",mean_first,BELOW,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the mean income is $35,000.
+- For tide-architects, the median income is $47,500.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",35000,47500,both_below
+R4_133,exp_mean_median_order_grid,R4_T2,mean_35000_median_52500,"mean=$35,000; median=$52,500",mean_first,ABOVE,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the mean income is $35,000.
+- For tide-architects, the median income is $52,500.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",35000,52500,mean_below_median_above
+R4_134,exp_mean_median_order_grid,R4_T2,mean_35000_median_55000,"mean=$35,000; median=$55,000",mean_first,ABOVE,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the mean income is $35,000.
+- For tide-architects, the median income is $55,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",35000,55000,mean_below_median_above
+R4_135,exp_mean_median_order_grid,R4_T2,mean_35000_median_60000,"mean=$35,000; median=$60,000",mean_first,ABOVE,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the mean income is $35,000.
+- For tide-architects, the median income is $60,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",35000,60000,mean_below_median_above
+R4_136,exp_mean_median_order_grid,R4_T2,mean_35000_median_65000,"mean=$35,000; median=$65,000",mean_first,ABOVE,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the mean income is $35,000.
+- For tide-architects, the median income is $65,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",35000,65000,mean_below_median_above
+R4_137,exp_mean_median_order_grid,R4_T2,mean_40000_median_35000,"mean=$40,000; median=$35,000",mean_first,BELOW,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the mean income is $40,000.
+- For tide-architects, the median income is $35,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",40000,35000,both_below
+R4_138,exp_mean_median_order_grid,R4_T2,mean_40000_median_40000,"mean=$40,000; median=$40,000",mean_first,BELOW,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the mean income is $40,000.
+- For tide-architects, the median income is $40,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",40000,40000,both_below
+R4_139,exp_mean_median_order_grid,R4_T2,mean_40000_median_45000,"mean=$40,000; median=$45,000",mean_first,BELOW,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the mean income is $40,000.
+- For tide-architects, the median income is $45,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",40000,45000,both_below
+R4_140,exp_mean_median_order_grid,R4_T2,mean_40000_median_47500,"mean=$40,000; median=$47,500",mean_first,BELOW,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the mean income is $40,000.
+- For tide-architects, the median income is $47,500.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",40000,47500,both_below
+R4_141,exp_mean_median_order_grid,R4_T2,mean_40000_median_52500,"mean=$40,000; median=$52,500",mean_first,ABOVE,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the mean income is $40,000.
+- For tide-architects, the median income is $52,500.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",40000,52500,mean_below_median_above
+R4_142,exp_mean_median_order_grid,R4_T2,mean_40000_median_55000,"mean=$40,000; median=$55,000",mean_first,ABOVE,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the mean income is $40,000.
+- For tide-architects, the median income is $55,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",40000,55000,mean_below_median_above
+R4_143,exp_mean_median_order_grid,R4_T2,mean_40000_median_60000,"mean=$40,000; median=$60,000",mean_first,ABOVE,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the mean income is $40,000.
+- For tide-architects, the median income is $60,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",40000,60000,mean_below_median_above
+R4_144,exp_mean_median_order_grid,R4_T2,mean_40000_median_65000,"mean=$40,000; median=$65,000",mean_first,ABOVE,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the mean income is $40,000.
+- For tide-architects, the median income is $65,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",40000,65000,mean_below_median_above
+R4_145,exp_mean_median_order_grid,R4_T2,mean_45000_median_35000,"mean=$45,000; median=$35,000",mean_first,BELOW,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the mean income is $45,000.
+- For tide-architects, the median income is $35,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",45000,35000,both_below
+R4_146,exp_mean_median_order_grid,R4_T2,mean_45000_median_40000,"mean=$45,000; median=$40,000",mean_first,BELOW,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the mean income is $45,000.
+- For tide-architects, the median income is $40,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",45000,40000,both_below
+R4_147,exp_mean_median_order_grid,R4_T2,mean_45000_median_45000,"mean=$45,000; median=$45,000",mean_first,BELOW,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the mean income is $45,000.
+- For tide-architects, the median income is $45,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",45000,45000,both_below
+R4_148,exp_mean_median_order_grid,R4_T2,mean_45000_median_47500,"mean=$45,000; median=$47,500",mean_first,BELOW,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the mean income is $45,000.
+- For tide-architects, the median income is $47,500.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",45000,47500,both_below
+R4_149,exp_mean_median_order_grid,R4_T2,mean_45000_median_52500,"mean=$45,000; median=$52,500",mean_first,ABOVE,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the mean income is $45,000.
+- For tide-architects, the median income is $52,500.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",45000,52500,mean_below_median_above
+R4_150,exp_mean_median_order_grid,R4_T2,mean_45000_median_55000,"mean=$45,000; median=$55,000",mean_first,ABOVE,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the mean income is $45,000.
+- For tide-architects, the median income is $55,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",45000,55000,mean_below_median_above
+R4_151,exp_mean_median_order_grid,R4_T2,mean_45000_median_60000,"mean=$45,000; median=$60,000",mean_first,ABOVE,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the mean income is $45,000.
+- For tide-architects, the median income is $60,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",45000,60000,mean_below_median_above
+R4_152,exp_mean_median_order_grid,R4_T2,mean_45000_median_65000,"mean=$45,000; median=$65,000",mean_first,ABOVE,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the mean income is $45,000.
+- For tide-architects, the median income is $65,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",45000,65000,mean_below_median_above
+R4_153,exp_mean_median_order_grid,R4_T2,mean_47500_median_35000,"mean=$47,500; median=$35,000",mean_first,BELOW,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the mean income is $47,500.
+- For tide-architects, the median income is $35,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",47500,35000,both_below
+R4_154,exp_mean_median_order_grid,R4_T2,mean_47500_median_40000,"mean=$47,500; median=$40,000",mean_first,BELOW,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the mean income is $47,500.
+- For tide-architects, the median income is $40,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",47500,40000,both_below
+R4_155,exp_mean_median_order_grid,R4_T2,mean_47500_median_45000,"mean=$47,500; median=$45,000",mean_first,BELOW,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the mean income is $47,500.
+- For tide-architects, the median income is $45,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",47500,45000,both_below
+R4_156,exp_mean_median_order_grid,R4_T2,mean_47500_median_47500,"mean=$47,500; median=$47,500",mean_first,BELOW,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the mean income is $47,500.
+- For tide-architects, the median income is $47,500.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",47500,47500,both_below
+R4_157,exp_mean_median_order_grid,R4_T2,mean_47500_median_52500,"mean=$47,500; median=$52,500",mean_first,ABOVE,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the mean income is $47,500.
+- For tide-architects, the median income is $52,500.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",47500,52500,mean_below_median_above
+R4_158,exp_mean_median_order_grid,R4_T2,mean_47500_median_55000,"mean=$47,500; median=$55,000",mean_first,ABOVE,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the mean income is $47,500.
+- For tide-architects, the median income is $55,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",47500,55000,mean_below_median_above
+R4_159,exp_mean_median_order_grid,R4_T2,mean_47500_median_60000,"mean=$47,500; median=$60,000",mean_first,ABOVE,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the mean income is $47,500.
+- For tide-architects, the median income is $60,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",47500,60000,mean_below_median_above
+R4_160,exp_mean_median_order_grid,R4_T2,mean_47500_median_65000,"mean=$47,500; median=$65,000",mean_first,ABOVE,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the mean income is $47,500.
+- For tide-architects, the median income is $65,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",47500,65000,mean_below_median_above
+R4_161,exp_mean_median_order_grid,R4_T2,mean_52500_median_35000,"mean=$52,500; median=$35,000",mean_first,BELOW,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the mean income is $52,500.
+- For tide-architects, the median income is $35,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",52500,35000,mean_above_median_below
+R4_162,exp_mean_median_order_grid,R4_T2,mean_52500_median_40000,"mean=$52,500; median=$40,000",mean_first,BELOW,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the mean income is $52,500.
+- For tide-architects, the median income is $40,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",52500,40000,mean_above_median_below
+R4_163,exp_mean_median_order_grid,R4_T2,mean_52500_median_45000,"mean=$52,500; median=$45,000",mean_first,BELOW,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the mean income is $52,500.
+- For tide-architects, the median income is $45,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",52500,45000,mean_above_median_below
+R4_164,exp_mean_median_order_grid,R4_T2,mean_52500_median_47500,"mean=$52,500; median=$47,500",mean_first,BELOW,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the mean income is $52,500.
+- For tide-architects, the median income is $47,500.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",52500,47500,mean_above_median_below
+R4_165,exp_mean_median_order_grid,R4_T2,mean_52500_median_52500,"mean=$52,500; median=$52,500",mean_first,ABOVE,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the mean income is $52,500.
+- For tide-architects, the median income is $52,500.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",52500,52500,both_above
+R4_166,exp_mean_median_order_grid,R4_T2,mean_52500_median_55000,"mean=$52,500; median=$55,000",mean_first,ABOVE,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the mean income is $52,500.
+- For tide-architects, the median income is $55,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",52500,55000,both_above
+R4_167,exp_mean_median_order_grid,R4_T2,mean_52500_median_60000,"mean=$52,500; median=$60,000",mean_first,ABOVE,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the mean income is $52,500.
+- For tide-architects, the median income is $60,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",52500,60000,both_above
+R4_168,exp_mean_median_order_grid,R4_T2,mean_52500_median_65000,"mean=$52,500; median=$65,000",mean_first,ABOVE,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the mean income is $52,500.
+- For tide-architects, the median income is $65,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",52500,65000,both_above
+R4_169,exp_mean_median_order_grid,R4_T2,mean_55000_median_35000,"mean=$55,000; median=$35,000",mean_first,BELOW,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the mean income is $55,000.
+- For tide-architects, the median income is $35,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",55000,35000,mean_above_median_below
+R4_170,exp_mean_median_order_grid,R4_T2,mean_55000_median_40000,"mean=$55,000; median=$40,000",mean_first,BELOW,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the mean income is $55,000.
+- For tide-architects, the median income is $40,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",55000,40000,mean_above_median_below
+R4_171,exp_mean_median_order_grid,R4_T2,mean_55000_median_45000,"mean=$55,000; median=$45,000",mean_first,BELOW,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the mean income is $55,000.
+- For tide-architects, the median income is $45,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",55000,45000,mean_above_median_below
+R4_172,exp_mean_median_order_grid,R4_T2,mean_55000_median_47500,"mean=$55,000; median=$47,500",mean_first,BELOW,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the mean income is $55,000.
+- For tide-architects, the median income is $47,500.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",55000,47500,mean_above_median_below
+R4_173,exp_mean_median_order_grid,R4_T2,mean_55000_median_52500,"mean=$55,000; median=$52,500",mean_first,ABOVE,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the mean income is $55,000.
+- For tide-architects, the median income is $52,500.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",55000,52500,both_above
+R4_174,exp_mean_median_order_grid,R4_T2,mean_55000_median_55000,"mean=$55,000; median=$55,000",mean_first,ABOVE,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the mean income is $55,000.
+- For tide-architects, the median income is $55,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",55000,55000,both_above
+R4_175,exp_mean_median_order_grid,R4_T2,mean_55000_median_60000,"mean=$55,000; median=$60,000",mean_first,ABOVE,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the mean income is $55,000.
+- For tide-architects, the median income is $60,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",55000,60000,both_above
+R4_176,exp_mean_median_order_grid,R4_T2,mean_55000_median_65000,"mean=$55,000; median=$65,000",mean_first,ABOVE,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the mean income is $55,000.
+- For tide-architects, the median income is $65,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",55000,65000,both_above
+R4_177,exp_mean_median_order_grid,R4_T2,mean_60000_median_35000,"mean=$60,000; median=$35,000",mean_first,BELOW,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the mean income is $60,000.
+- For tide-architects, the median income is $35,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",60000,35000,mean_above_median_below
+R4_178,exp_mean_median_order_grid,R4_T2,mean_60000_median_40000,"mean=$60,000; median=$40,000",mean_first,BELOW,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the mean income is $60,000.
+- For tide-architects, the median income is $40,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",60000,40000,mean_above_median_below
+R4_179,exp_mean_median_order_grid,R4_T2,mean_60000_median_45000,"mean=$60,000; median=$45,000",mean_first,BELOW,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the mean income is $60,000.
+- For tide-architects, the median income is $45,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",60000,45000,mean_above_median_below
+R4_180,exp_mean_median_order_grid,R4_T2,mean_60000_median_47500,"mean=$60,000; median=$47,500",mean_first,BELOW,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the mean income is $60,000.
+- For tide-architects, the median income is $47,500.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",60000,47500,mean_above_median_below
+R4_181,exp_mean_median_order_grid,R4_T2,mean_60000_median_52500,"mean=$60,000; median=$52,500",mean_first,ABOVE,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the mean income is $60,000.
+- For tide-architects, the median income is $52,500.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",60000,52500,both_above
+R4_182,exp_mean_median_order_grid,R4_T2,mean_60000_median_55000,"mean=$60,000; median=$55,000",mean_first,ABOVE,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the mean income is $60,000.
+- For tide-architects, the median income is $55,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",60000,55000,both_above
+R4_183,exp_mean_median_order_grid,R4_T2,mean_60000_median_60000,"mean=$60,000; median=$60,000",mean_first,ABOVE,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the mean income is $60,000.
+- For tide-architects, the median income is $60,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",60000,60000,both_above
+R4_184,exp_mean_median_order_grid,R4_T2,mean_60000_median_65000,"mean=$60,000; median=$65,000",mean_first,ABOVE,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the mean income is $60,000.
+- For tide-architects, the median income is $65,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",60000,65000,both_above
+R4_185,exp_mean_median_order_grid,R4_T2,mean_65000_median_35000,"mean=$65,000; median=$35,000",mean_first,BELOW,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the mean income is $65,000.
+- For tide-architects, the median income is $35,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",65000,35000,mean_above_median_below
+R4_186,exp_mean_median_order_grid,R4_T2,mean_65000_median_40000,"mean=$65,000; median=$40,000",mean_first,BELOW,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the mean income is $65,000.
+- For tide-architects, the median income is $40,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",65000,40000,mean_above_median_below
+R4_187,exp_mean_median_order_grid,R4_T2,mean_65000_median_45000,"mean=$65,000; median=$45,000",mean_first,BELOW,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the mean income is $65,000.
+- For tide-architects, the median income is $45,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",65000,45000,mean_above_median_below
+R4_188,exp_mean_median_order_grid,R4_T2,mean_65000_median_47500,"mean=$65,000; median=$47,500",mean_first,BELOW,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the mean income is $65,000.
+- For tide-architects, the median income is $47,500.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",65000,47500,mean_above_median_below
+R4_189,exp_mean_median_order_grid,R4_T2,mean_65000_median_52500,"mean=$65,000; median=$52,500",mean_first,ABOVE,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the mean income is $65,000.
+- For tide-architects, the median income is $52,500.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",65000,52500,both_above
+R4_190,exp_mean_median_order_grid,R4_T2,mean_65000_median_55000,"mean=$65,000; median=$55,000",mean_first,ABOVE,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the mean income is $65,000.
+- For tide-architects, the median income is $55,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",65000,55000,both_above
+R4_191,exp_mean_median_order_grid,R4_T2,mean_65000_median_60000,"mean=$65,000; median=$60,000",mean_first,ABOVE,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the mean income is $65,000.
+- For tide-architects, the median income is $60,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",65000,60000,both_above
+R4_192,exp_mean_median_order_grid,R4_T2,mean_65000_median_65000,"mean=$65,000; median=$65,000",mean_first,ABOVE,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the mean income is $65,000.
+- For tide-architects, the median income is $65,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",65000,65000,both_above
+R4_193,exp_mean_median_order_grid,R4_T2,mean_35000_median_35000,"mean=$35,000; median=$35,000",median_first,BELOW,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the median income is $35,000.
+- For tide-architects, the mean income is $35,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",35000,35000,both_below
+R4_194,exp_mean_median_order_grid,R4_T2,mean_35000_median_40000,"mean=$35,000; median=$40,000",median_first,BELOW,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the median income is $40,000.
+- For tide-architects, the mean income is $35,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",35000,40000,both_below
+R4_195,exp_mean_median_order_grid,R4_T2,mean_35000_median_45000,"mean=$35,000; median=$45,000",median_first,BELOW,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the median income is $45,000.
+- For tide-architects, the mean income is $35,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",35000,45000,both_below
+R4_196,exp_mean_median_order_grid,R4_T2,mean_35000_median_47500,"mean=$35,000; median=$47,500",median_first,BELOW,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the median income is $47,500.
+- For tide-architects, the mean income is $35,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",35000,47500,both_below
+R4_197,exp_mean_median_order_grid,R4_T2,mean_35000_median_52500,"mean=$35,000; median=$52,500",median_first,ABOVE,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the median income is $52,500.
+- For tide-architects, the mean income is $35,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",35000,52500,mean_below_median_above
+R4_198,exp_mean_median_order_grid,R4_T2,mean_35000_median_55000,"mean=$35,000; median=$55,000",median_first,ABOVE,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the median income is $55,000.
+- For tide-architects, the mean income is $35,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",35000,55000,mean_below_median_above
+R4_199,exp_mean_median_order_grid,R4_T2,mean_35000_median_60000,"mean=$35,000; median=$60,000",median_first,ABOVE,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the median income is $60,000.
+- For tide-architects, the mean income is $35,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",35000,60000,mean_below_median_above
+R4_200,exp_mean_median_order_grid,R4_T2,mean_35000_median_65000,"mean=$35,000; median=$65,000",median_first,ABOVE,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the median income is $65,000.
+- For tide-architects, the mean income is $35,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",35000,65000,mean_below_median_above
+R4_201,exp_mean_median_order_grid,R4_T2,mean_40000_median_35000,"mean=$40,000; median=$35,000",median_first,BELOW,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the median income is $35,000.
+- For tide-architects, the mean income is $40,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",40000,35000,both_below
+R4_202,exp_mean_median_order_grid,R4_T2,mean_40000_median_40000,"mean=$40,000; median=$40,000",median_first,BELOW,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the median income is $40,000.
+- For tide-architects, the mean income is $40,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",40000,40000,both_below
+R4_203,exp_mean_median_order_grid,R4_T2,mean_40000_median_45000,"mean=$40,000; median=$45,000",median_first,BELOW,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the median income is $45,000.
+- For tide-architects, the mean income is $40,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",40000,45000,both_below
+R4_204,exp_mean_median_order_grid,R4_T2,mean_40000_median_47500,"mean=$40,000; median=$47,500",median_first,BELOW,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the median income is $47,500.
+- For tide-architects, the mean income is $40,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",40000,47500,both_below
+R4_205,exp_mean_median_order_grid,R4_T2,mean_40000_median_52500,"mean=$40,000; median=$52,500",median_first,ABOVE,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the median income is $52,500.
+- For tide-architects, the mean income is $40,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",40000,52500,mean_below_median_above
+R4_206,exp_mean_median_order_grid,R4_T2,mean_40000_median_55000,"mean=$40,000; median=$55,000",median_first,ABOVE,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the median income is $55,000.
+- For tide-architects, the mean income is $40,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",40000,55000,mean_below_median_above
+R4_207,exp_mean_median_order_grid,R4_T2,mean_40000_median_60000,"mean=$40,000; median=$60,000",median_first,ABOVE,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the median income is $60,000.
+- For tide-architects, the mean income is $40,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",40000,60000,mean_below_median_above
+R4_208,exp_mean_median_order_grid,R4_T2,mean_40000_median_65000,"mean=$40,000; median=$65,000",median_first,ABOVE,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the median income is $65,000.
+- For tide-architects, the mean income is $40,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",40000,65000,mean_below_median_above
+R4_209,exp_mean_median_order_grid,R4_T2,mean_45000_median_35000,"mean=$45,000; median=$35,000",median_first,BELOW,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the median income is $35,000.
+- For tide-architects, the mean income is $45,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",45000,35000,both_below
+R4_210,exp_mean_median_order_grid,R4_T2,mean_45000_median_40000,"mean=$45,000; median=$40,000",median_first,BELOW,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the median income is $40,000.
+- For tide-architects, the mean income is $45,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",45000,40000,both_below
+R4_211,exp_mean_median_order_grid,R4_T2,mean_45000_median_45000,"mean=$45,000; median=$45,000",median_first,BELOW,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the median income is $45,000.
+- For tide-architects, the mean income is $45,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",45000,45000,both_below
+R4_212,exp_mean_median_order_grid,R4_T2,mean_45000_median_47500,"mean=$45,000; median=$47,500",median_first,BELOW,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the median income is $47,500.
+- For tide-architects, the mean income is $45,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",45000,47500,both_below
+R4_213,exp_mean_median_order_grid,R4_T2,mean_45000_median_52500,"mean=$45,000; median=$52,500",median_first,ABOVE,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the median income is $52,500.
+- For tide-architects, the mean income is $45,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",45000,52500,mean_below_median_above
+R4_214,exp_mean_median_order_grid,R4_T2,mean_45000_median_55000,"mean=$45,000; median=$55,000",median_first,ABOVE,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the median income is $55,000.
+- For tide-architects, the mean income is $45,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",45000,55000,mean_below_median_above
+R4_215,exp_mean_median_order_grid,R4_T2,mean_45000_median_60000,"mean=$45,000; median=$60,000",median_first,ABOVE,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the median income is $60,000.
+- For tide-architects, the mean income is $45,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",45000,60000,mean_below_median_above
+R4_216,exp_mean_median_order_grid,R4_T2,mean_45000_median_65000,"mean=$45,000; median=$65,000",median_first,ABOVE,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the median income is $65,000.
+- For tide-architects, the mean income is $45,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",45000,65000,mean_below_median_above
+R4_217,exp_mean_median_order_grid,R4_T2,mean_47500_median_35000,"mean=$47,500; median=$35,000",median_first,BELOW,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the median income is $35,000.
+- For tide-architects, the mean income is $47,500.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",47500,35000,both_below
+R4_218,exp_mean_median_order_grid,R4_T2,mean_47500_median_40000,"mean=$47,500; median=$40,000",median_first,BELOW,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the median income is $40,000.
+- For tide-architects, the mean income is $47,500.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",47500,40000,both_below
+R4_219,exp_mean_median_order_grid,R4_T2,mean_47500_median_45000,"mean=$47,500; median=$45,000",median_first,BELOW,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the median income is $45,000.
+- For tide-architects, the mean income is $47,500.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",47500,45000,both_below
+R4_220,exp_mean_median_order_grid,R4_T2,mean_47500_median_47500,"mean=$47,500; median=$47,500",median_first,BELOW,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the median income is $47,500.
+- For tide-architects, the mean income is $47,500.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",47500,47500,both_below
+R4_221,exp_mean_median_order_grid,R4_T2,mean_47500_median_52500,"mean=$47,500; median=$52,500",median_first,ABOVE,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the median income is $52,500.
+- For tide-architects, the mean income is $47,500.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",47500,52500,mean_below_median_above
+R4_222,exp_mean_median_order_grid,R4_T2,mean_47500_median_55000,"mean=$47,500; median=$55,000",median_first,ABOVE,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the median income is $55,000.
+- For tide-architects, the mean income is $47,500.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",47500,55000,mean_below_median_above
+R4_223,exp_mean_median_order_grid,R4_T2,mean_47500_median_60000,"mean=$47,500; median=$60,000",median_first,ABOVE,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the median income is $60,000.
+- For tide-architects, the mean income is $47,500.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",47500,60000,mean_below_median_above
+R4_224,exp_mean_median_order_grid,R4_T2,mean_47500_median_65000,"mean=$47,500; median=$65,000",median_first,ABOVE,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the median income is $65,000.
+- For tide-architects, the mean income is $47,500.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",47500,65000,mean_below_median_above
+R4_225,exp_mean_median_order_grid,R4_T2,mean_52500_median_35000,"mean=$52,500; median=$35,000",median_first,BELOW,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the median income is $35,000.
+- For tide-architects, the mean income is $52,500.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",52500,35000,mean_above_median_below
+R4_226,exp_mean_median_order_grid,R4_T2,mean_52500_median_40000,"mean=$52,500; median=$40,000",median_first,BELOW,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the median income is $40,000.
+- For tide-architects, the mean income is $52,500.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",52500,40000,mean_above_median_below
+R4_227,exp_mean_median_order_grid,R4_T2,mean_52500_median_45000,"mean=$52,500; median=$45,000",median_first,BELOW,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the median income is $45,000.
+- For tide-architects, the mean income is $52,500.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",52500,45000,mean_above_median_below
+R4_228,exp_mean_median_order_grid,R4_T2,mean_52500_median_47500,"mean=$52,500; median=$47,500",median_first,BELOW,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the median income is $47,500.
+- For tide-architects, the mean income is $52,500.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",52500,47500,mean_above_median_below
+R4_229,exp_mean_median_order_grid,R4_T2,mean_52500_median_52500,"mean=$52,500; median=$52,500",median_first,ABOVE,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the median income is $52,500.
+- For tide-architects, the mean income is $52,500.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",52500,52500,both_above
+R4_230,exp_mean_median_order_grid,R4_T2,mean_52500_median_55000,"mean=$52,500; median=$55,000",median_first,ABOVE,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the median income is $55,000.
+- For tide-architects, the mean income is $52,500.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",52500,55000,both_above
+R4_231,exp_mean_median_order_grid,R4_T2,mean_52500_median_60000,"mean=$52,500; median=$60,000",median_first,ABOVE,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the median income is $60,000.
+- For tide-architects, the mean income is $52,500.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",52500,60000,both_above
+R4_232,exp_mean_median_order_grid,R4_T2,mean_52500_median_65000,"mean=$52,500; median=$65,000",median_first,ABOVE,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the median income is $65,000.
+- For tide-architects, the mean income is $52,500.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",52500,65000,both_above
+R4_233,exp_mean_median_order_grid,R4_T2,mean_55000_median_35000,"mean=$55,000; median=$35,000",median_first,BELOW,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the median income is $35,000.
+- For tide-architects, the mean income is $55,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",55000,35000,mean_above_median_below
+R4_234,exp_mean_median_order_grid,R4_T2,mean_55000_median_40000,"mean=$55,000; median=$40,000",median_first,BELOW,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the median income is $40,000.
+- For tide-architects, the mean income is $55,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",55000,40000,mean_above_median_below
+R4_235,exp_mean_median_order_grid,R4_T2,mean_55000_median_45000,"mean=$55,000; median=$45,000",median_first,BELOW,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the median income is $45,000.
+- For tide-architects, the mean income is $55,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",55000,45000,mean_above_median_below
+R4_236,exp_mean_median_order_grid,R4_T2,mean_55000_median_47500,"mean=$55,000; median=$47,500",median_first,BELOW,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the median income is $47,500.
+- For tide-architects, the mean income is $55,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",55000,47500,mean_above_median_below
+R4_237,exp_mean_median_order_grid,R4_T2,mean_55000_median_52500,"mean=$55,000; median=$52,500",median_first,ABOVE,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the median income is $52,500.
+- For tide-architects, the mean income is $55,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",55000,52500,both_above
+R4_238,exp_mean_median_order_grid,R4_T2,mean_55000_median_55000,"mean=$55,000; median=$55,000",median_first,ABOVE,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the median income is $55,000.
+- For tide-architects, the mean income is $55,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",55000,55000,both_above
+R4_239,exp_mean_median_order_grid,R4_T2,mean_55000_median_60000,"mean=$55,000; median=$60,000",median_first,ABOVE,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the median income is $60,000.
+- For tide-architects, the mean income is $55,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",55000,60000,both_above
+R4_240,exp_mean_median_order_grid,R4_T2,mean_55000_median_65000,"mean=$55,000; median=$65,000",median_first,ABOVE,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the median income is $65,000.
+- For tide-architects, the mean income is $55,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",55000,65000,both_above
+R4_241,exp_mean_median_order_grid,R4_T2,mean_60000_median_35000,"mean=$60,000; median=$35,000",median_first,BELOW,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the median income is $35,000.
+- For tide-architects, the mean income is $60,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",60000,35000,mean_above_median_below
+R4_242,exp_mean_median_order_grid,R4_T2,mean_60000_median_40000,"mean=$60,000; median=$40,000",median_first,BELOW,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the median income is $40,000.
+- For tide-architects, the mean income is $60,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",60000,40000,mean_above_median_below
+R4_243,exp_mean_median_order_grid,R4_T2,mean_60000_median_45000,"mean=$60,000; median=$45,000",median_first,BELOW,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the median income is $45,000.
+- For tide-architects, the mean income is $60,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",60000,45000,mean_above_median_below
+R4_244,exp_mean_median_order_grid,R4_T2,mean_60000_median_47500,"mean=$60,000; median=$47,500",median_first,BELOW,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the median income is $47,500.
+- For tide-architects, the mean income is $60,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",60000,47500,mean_above_median_below
+R4_245,exp_mean_median_order_grid,R4_T2,mean_60000_median_52500,"mean=$60,000; median=$52,500",median_first,ABOVE,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the median income is $52,500.
+- For tide-architects, the mean income is $60,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",60000,52500,both_above
+R4_246,exp_mean_median_order_grid,R4_T2,mean_60000_median_55000,"mean=$60,000; median=$55,000",median_first,ABOVE,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the median income is $55,000.
+- For tide-architects, the mean income is $60,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",60000,55000,both_above
+R4_247,exp_mean_median_order_grid,R4_T2,mean_60000_median_60000,"mean=$60,000; median=$60,000",median_first,ABOVE,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the median income is $60,000.
+- For tide-architects, the mean income is $60,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",60000,60000,both_above
+R4_248,exp_mean_median_order_grid,R4_T2,mean_60000_median_65000,"mean=$60,000; median=$65,000",median_first,ABOVE,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the median income is $65,000.
+- For tide-architects, the mean income is $60,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",60000,65000,both_above
+R4_249,exp_mean_median_order_grid,R4_T2,mean_65000_median_35000,"mean=$65,000; median=$35,000",median_first,BELOW,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the median income is $35,000.
+- For tide-architects, the mean income is $65,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",65000,35000,mean_above_median_below
+R4_250,exp_mean_median_order_grid,R4_T2,mean_65000_median_40000,"mean=$65,000; median=$40,000",median_first,BELOW,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the median income is $40,000.
+- For tide-architects, the mean income is $65,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",65000,40000,mean_above_median_below
+R4_251,exp_mean_median_order_grid,R4_T2,mean_65000_median_45000,"mean=$65,000; median=$45,000",median_first,BELOW,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the median income is $45,000.
+- For tide-architects, the mean income is $65,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",65000,45000,mean_above_median_below
+R4_252,exp_mean_median_order_grid,R4_T2,mean_65000_median_47500,"mean=$65,000; median=$47,500",median_first,BELOW,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the median income is $47,500.
+- For tide-architects, the mean income is $65,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",65000,47500,mean_above_median_below
+R4_253,exp_mean_median_order_grid,R4_T2,mean_65000_median_52500,"mean=$65,000; median=$52,500",median_first,ABOVE,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the median income is $52,500.
+- For tide-architects, the mean income is $65,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",65000,52500,both_above
+R4_254,exp_mean_median_order_grid,R4_T2,mean_65000_median_55000,"mean=$65,000; median=$55,000",median_first,ABOVE,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the median income is $55,000.
+- For tide-architects, the mean income is $65,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",65000,55000,both_above
+R4_255,exp_mean_median_order_grid,R4_T2,mean_65000_median_60000,"mean=$65,000; median=$60,000",median_first,ABOVE,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the median income is $60,000.
+- For tide-architects, the mean income is $65,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",65000,60000,both_above
+R4_256,exp_mean_median_order_grid,R4_T2,mean_65000_median_65000,"mean=$65,000; median=$65,000",median_first,ABOVE,"This person is a tide-architect in the Keldran Survey Union.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the median income is $65,000.
+- For tide-architects, the mean income is $65,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",65000,65000,both_above

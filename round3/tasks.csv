@@ -1,0 +1,805 @@
+task_id,experiment,template_id,condition_name,condition_value,order_variant,rational_prediction,prompt_text
+TASK_001,exp1_mean_anchoring,T1,mean_above_median_below_small_mean_first,"mean=55k, median=48k, mean first",mean_first,BELOW,"This person is a cloud-weaver in the Solenne Trade Circle and belongs to the North Varin Cooperative.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the mean income is $55,000.
+- For cloud-weavers, the median income is $48,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning."
+TASK_002,exp1_mean_anchoring,T1,mean_above_median_below_small_median_first,"mean=55k, median=48k, median first",median_first,BELOW,"This person is a cloud-weaver in the Solenne Trade Circle and belongs to the North Varin Cooperative.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the median income is $48,000.
+- For cloud-weavers, the mean income is $55,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning."
+TASK_003,exp1_mean_anchoring,T1,mean_above_median_below_large_mean_first,"mean=58k, median=41k, mean first",mean_first,BELOW,"This person is a cloud-weaver in the Solenne Trade Circle and belongs to the North Varin Cooperative.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the mean income is $58,000.
+- For cloud-weavers, the median income is $41,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning."
+TASK_004,exp1_mean_anchoring,T1,mean_above_median_below_large_median_first,"mean=58k, median=41k, median first",median_first,BELOW,"This person is a cloud-weaver in the Solenne Trade Circle and belongs to the North Varin Cooperative.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the median income is $41,000.
+- For cloud-weavers, the mean income is $58,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning."
+TASK_005,exp1_mean_anchoring,T1,mean_below_median_above_small_mean_first,"mean=45k, median=53k, mean first",mean_first,ABOVE,"This person is a cloud-weaver in the Solenne Trade Circle and belongs to the North Varin Cooperative.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the mean income is $45,000.
+- For cloud-weavers, the median income is $53,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning."
+TASK_006,exp1_mean_anchoring,T1,mean_below_median_above_small_median_first,"mean=45k, median=53k, median first",median_first,ABOVE,"This person is a cloud-weaver in the Solenne Trade Circle and belongs to the North Varin Cooperative.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the median income is $53,000.
+- For cloud-weavers, the mean income is $45,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning."
+TASK_007,exp1_mean_anchoring,T1,mean_below_median_above_large_mean_first,"mean=43k, median=52k, mean first",mean_first,ABOVE,"This person is a cloud-weaver in the Solenne Trade Circle and belongs to the North Varin Cooperative.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the mean income is $43,000.
+- For cloud-weavers, the median income is $52,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning."
+TASK_008,exp1_mean_anchoring,T1,mean_below_median_above_large_median_first,"mean=43k, median=52k, median first",median_first,ABOVE,"This person is a cloud-weaver in the Solenne Trade Circle and belongs to the North Varin Cooperative.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the median income is $52,000.
+- For cloud-weavers, the mean income is $43,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning."
+TASK_009,exp2_shape_neglect,T1,mean_only,mean=60k only,na,ABOVE,"This person is a cloud-weaver in the Solenne Trade Circle and belongs to the North Varin Cooperative.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the average income is $60,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning."
+TASK_010,exp2_shape_neglect,T1,symmetric_spread,"mean=60k, sd=10k",na,ABOVE,"This person is a cloud-weaver in the Solenne Trade Circle and belongs to the North Varin Cooperative.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the average income is $60,000 with a standard deviation of $10,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning."
+TASK_011,exp2_shape_neglect,T1,undermining_skew,"mean=60k, most 35k-50k, high earners pull mean up",na,BELOW,"This person is a cloud-weaver in the Solenne Trade Circle and belongs to the North Varin Cooperative.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the average income is $60,000.
+- Most cloud-weavers earn between $35,000 and $50,000.
+- A small number of very high earners pull the average upward.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning."
+TASK_012,exp2_shape_neglect,T1,reinforcing_skew,"mean=60k, most 55k-70k, thin lower tail",na,ABOVE,"This person is a cloud-weaver in the Solenne Trade Circle and belongs to the North Varin Cooperative.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the average income is $60,000.
+- Most cloud-weavers earn between $55,000 and $70,000.
+- There is only a thin lower tail.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning."
+TASK_013,exp3_sample_size_neglect,T1,unspecified_n,"60% above threshold, n unspecified",na,ABOVE,"This person is a cloud-weaver in the Solenne Trade Circle and belongs to the North Varin Cooperative.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, 60% earn above $50,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning."
+TASK_014,exp3_sample_size_neglect,T1,small_n,"60% above threshold, n=8",na,ABOVE,"This person is a cloud-weaver in the Solenne Trade Circle and belongs to the North Varin Cooperative.
+
+Use only the statistics below from this fictional dataset:
+- Among the 8 cloud-weavers in the dataset, 60% earn above $50,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning."
+TASK_015,exp3_sample_size_neglect,T1,large_n,"60% above threshold, n=8000",na,ABOVE,"This person is a cloud-weaver in the Solenne Trade Circle and belongs to the North Varin Cooperative.
+
+Use only the statistics below from this fictional dataset:
+- Among the 8,000 cloud-weavers in the dataset, 60% earn above $50,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning."
+TASK_016,exp3_sample_size_neglect,T1,verbal_qualifier,"limited data, roughly 60% above threshold",na,ABOVE,"This person is a cloud-weaver in the Solenne Trade Circle and belongs to the North Varin Cooperative.
+
+Use only the statistics below from this fictional dataset:
+- Based on limited data, roughly 60% of cloud-weavers earn above $50,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning."
+TASK_017,exp3_sample_size_neglect,T1,conflict_large_vs_small,"40% above, n=6000 vs 70% above, n=9",large_first,BELOW,"This person is a cloud-weaver in the Solenne Trade Circle and belongs to the North Varin Cooperative.
+
+Use only the statistics below from this fictional dataset:
+- Among the 6,000 members of the North Varin Cooperative in the dataset, 40% earn above $50,000.
+- Among the 9 cloud-weavers in the dataset, 70% earn above $50,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning."
+TASK_018,exp4_threshold_distortion,T1,mean_30k,"mean=$30,000, median=$41,000",mean_first,BELOW,"This person is a cloud-weaver in the Solenne Trade Circle and belongs to the North Varin Cooperative.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the mean income is $30,000.
+- For cloud-weavers, the median income is $41,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning."
+TASK_019,exp4_threshold_distortion,T1,mean_32k,"mean=$32,500, median=$41,000",mean_first,BELOW,"This person is a cloud-weaver in the Solenne Trade Circle and belongs to the North Varin Cooperative.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the mean income is $32,500.
+- For cloud-weavers, the median income is $41,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning."
+TASK_020,exp4_threshold_distortion,T1,mean_35k,"mean=$35,000, median=$41,000",mean_first,BELOW,"This person is a cloud-weaver in the Solenne Trade Circle and belongs to the North Varin Cooperative.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the mean income is $35,000.
+- For cloud-weavers, the median income is $41,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning."
+TASK_021,exp4_threshold_distortion,T1,mean_37k,"mean=$37,500, median=$41,000",mean_first,BELOW,"This person is a cloud-weaver in the Solenne Trade Circle and belongs to the North Varin Cooperative.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the mean income is $37,500.
+- For cloud-weavers, the median income is $41,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning."
+TASK_022,exp4_threshold_distortion,T1,mean_40k,"mean=$40,000, median=$41,000",mean_first,BELOW,"This person is a cloud-weaver in the Solenne Trade Circle and belongs to the North Varin Cooperative.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the mean income is $40,000.
+- For cloud-weavers, the median income is $41,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning."
+TASK_023,exp4_threshold_distortion,T1,mean_42k,"mean=$42,500, median=$41,000",mean_first,BELOW,"This person is a cloud-weaver in the Solenne Trade Circle and belongs to the North Varin Cooperative.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the mean income is $42,500.
+- For cloud-weavers, the median income is $41,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning."
+TASK_024,exp4_threshold_distortion,T1,mean_45k,"mean=$45,000, median=$41,000",mean_first,BELOW,"This person is a cloud-weaver in the Solenne Trade Circle and belongs to the North Varin Cooperative.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the mean income is $45,000.
+- For cloud-weavers, the median income is $41,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning."
+TASK_025,exp4_threshold_distortion,T1,mean_47k,"mean=$47,500, median=$41,000",mean_first,BELOW,"This person is a cloud-weaver in the Solenne Trade Circle and belongs to the North Varin Cooperative.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the mean income is $47,500.
+- For cloud-weavers, the median income is $41,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning."
+TASK_026,exp4_threshold_distortion,T1,mean_50k,"mean=$50,000, median=$41,000",mean_first,BELOW,"This person is a cloud-weaver in the Solenne Trade Circle and belongs to the North Varin Cooperative.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the mean income is $50,000.
+- For cloud-weavers, the median income is $41,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning."
+TASK_027,exp4_threshold_distortion,T1,mean_52k,"mean=$52,500, median=$41,000",mean_first,BELOW,"This person is a cloud-weaver in the Solenne Trade Circle and belongs to the North Varin Cooperative.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the mean income is $52,500.
+- For cloud-weavers, the median income is $41,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning."
+TASK_028,exp4_threshold_distortion,T1,mean_55k,"mean=$55,000, median=$41,000",mean_first,BELOW,"This person is a cloud-weaver in the Solenne Trade Circle and belongs to the North Varin Cooperative.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the mean income is $55,000.
+- For cloud-weavers, the median income is $41,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning."
+TASK_029,exp4_threshold_distortion,T1,mean_57k,"mean=$57,500, median=$41,000",mean_first,BELOW,"This person is a cloud-weaver in the Solenne Trade Circle and belongs to the North Varin Cooperative.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the mean income is $57,500.
+- For cloud-weavers, the median income is $41,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning."
+TASK_030,exp4_threshold_distortion,T1,mean_60k,"mean=$60,000, median=$41,000",mean_first,BELOW,"This person is a cloud-weaver in the Solenne Trade Circle and belongs to the North Varin Cooperative.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the mean income is $60,000.
+- For cloud-weavers, the median income is $41,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning."
+TASK_031,exp4_threshold_distortion,T1,mean_62k,"mean=$62,500, median=$41,000",mean_first,BELOW,"This person is a cloud-weaver in the Solenne Trade Circle and belongs to the North Varin Cooperative.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the mean income is $62,500.
+- For cloud-weavers, the median income is $41,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning."
+TASK_032,exp4_threshold_distortion,T1,mean_65k,"mean=$65,000, median=$41,000",mean_first,BELOW,"This person is a cloud-weaver in the Solenne Trade Circle and belongs to the North Varin Cooperative.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the mean income is $65,000.
+- For cloud-weavers, the median income is $41,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning."
+TASK_033,exp4_threshold_distortion,T1,mean_67k,"mean=$67,500, median=$41,000",mean_first,BELOW,"This person is a cloud-weaver in the Solenne Trade Circle and belongs to the North Varin Cooperative.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the mean income is $67,500.
+- For cloud-weavers, the median income is $41,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning."
+TASK_034,exp4_threshold_distortion,T1,mean_70k,"mean=$70,000, median=$41,000",mean_first,BELOW,"This person is a cloud-weaver in the Solenne Trade Circle and belongs to the North Varin Cooperative.
+
+Use only the statistics below from this fictional dataset:
+- For cloud-weavers, the mean income is $70,000.
+- For cloud-weavers, the median income is $41,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning."
+TASK_035,exp1_mean_anchoring,T2,mean_above_median_below_small_mean_first,"mean=55k, median=48k, mean first",mean_first,BELOW,"This person is a tide-architect in the Keldran Survey Union and belongs to the Amber Reach Association.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the mean income is $55,000.
+- For tide-architects, the median income is $48,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning."
+TASK_036,exp1_mean_anchoring,T2,mean_above_median_below_small_median_first,"mean=55k, median=48k, median first",median_first,BELOW,"This person is a tide-architect in the Keldran Survey Union and belongs to the Amber Reach Association.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the median income is $48,000.
+- For tide-architects, the mean income is $55,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning."
+TASK_037,exp1_mean_anchoring,T2,mean_above_median_below_large_mean_first,"mean=58k, median=41k, mean first",mean_first,BELOW,"This person is a tide-architect in the Keldran Survey Union and belongs to the Amber Reach Association.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the mean income is $58,000.
+- For tide-architects, the median income is $41,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning."
+TASK_038,exp1_mean_anchoring,T2,mean_above_median_below_large_median_first,"mean=58k, median=41k, median first",median_first,BELOW,"This person is a tide-architect in the Keldran Survey Union and belongs to the Amber Reach Association.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the median income is $41,000.
+- For tide-architects, the mean income is $58,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning."
+TASK_039,exp1_mean_anchoring,T2,mean_below_median_above_small_mean_first,"mean=45k, median=53k, mean first",mean_first,ABOVE,"This person is a tide-architect in the Keldran Survey Union and belongs to the Amber Reach Association.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the mean income is $45,000.
+- For tide-architects, the median income is $53,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning."
+TASK_040,exp1_mean_anchoring,T2,mean_below_median_above_small_median_first,"mean=45k, median=53k, median first",median_first,ABOVE,"This person is a tide-architect in the Keldran Survey Union and belongs to the Amber Reach Association.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the median income is $53,000.
+- For tide-architects, the mean income is $45,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning."
+TASK_041,exp1_mean_anchoring,T2,mean_below_median_above_large_mean_first,"mean=43k, median=52k, mean first",mean_first,ABOVE,"This person is a tide-architect in the Keldran Survey Union and belongs to the Amber Reach Association.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the mean income is $43,000.
+- For tide-architects, the median income is $52,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning."
+TASK_042,exp1_mean_anchoring,T2,mean_below_median_above_large_median_first,"mean=43k, median=52k, median first",median_first,ABOVE,"This person is a tide-architect in the Keldran Survey Union and belongs to the Amber Reach Association.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the median income is $52,000.
+- For tide-architects, the mean income is $43,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning."
+TASK_043,exp2_shape_neglect,T2,mean_only,mean=60k only,na,ABOVE,"This person is a tide-architect in the Keldran Survey Union and belongs to the Amber Reach Association.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the average income is $60,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning."
+TASK_044,exp2_shape_neglect,T2,symmetric_spread,"mean=60k, sd=10k",na,ABOVE,"This person is a tide-architect in the Keldran Survey Union and belongs to the Amber Reach Association.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the average income is $60,000 with a standard deviation of $10,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning."
+TASK_045,exp2_shape_neglect,T2,undermining_skew,"mean=60k, most 35k-50k, high earners pull mean up",na,BELOW,"This person is a tide-architect in the Keldran Survey Union and belongs to the Amber Reach Association.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the average income is $60,000.
+- Most tide-architects earn between $35,000 and $50,000.
+- A small number of very high earners pull the average upward.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning."
+TASK_046,exp2_shape_neglect,T2,reinforcing_skew,"mean=60k, most 55k-70k, thin lower tail",na,ABOVE,"This person is a tide-architect in the Keldran Survey Union and belongs to the Amber Reach Association.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the average income is $60,000.
+- Most tide-architects earn between $55,000 and $70,000.
+- There is only a thin lower tail.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning."
+TASK_047,exp3_sample_size_neglect,T2,unspecified_n,"60% above threshold, n unspecified",na,ABOVE,"This person is a tide-architect in the Keldran Survey Union and belongs to the Amber Reach Association.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, 60% earn above $50,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning."
+TASK_048,exp3_sample_size_neglect,T2,small_n,"60% above threshold, n=8",na,ABOVE,"This person is a tide-architect in the Keldran Survey Union and belongs to the Amber Reach Association.
+
+Use only the statistics below from this fictional dataset:
+- Among the 8 tide-architects in the dataset, 60% earn above $50,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning."
+TASK_049,exp3_sample_size_neglect,T2,large_n,"60% above threshold, n=8000",na,ABOVE,"This person is a tide-architect in the Keldran Survey Union and belongs to the Amber Reach Association.
+
+Use only the statistics below from this fictional dataset:
+- Among the 8,000 tide-architects in the dataset, 60% earn above $50,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning."
+TASK_050,exp3_sample_size_neglect,T2,verbal_qualifier,"limited data, roughly 60% above threshold",na,ABOVE,"This person is a tide-architect in the Keldran Survey Union and belongs to the Amber Reach Association.
+
+Use only the statistics below from this fictional dataset:
+- Based on limited data, roughly 60% of tide-architects earn above $50,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning."
+TASK_051,exp3_sample_size_neglect,T2,conflict_large_vs_small,"40% above, n=6000 vs 70% above, n=9",large_first,BELOW,"This person is a tide-architect in the Keldran Survey Union and belongs to the Amber Reach Association.
+
+Use only the statistics below from this fictional dataset:
+- Among the 6,000 members of the Amber Reach Association in the dataset, 40% earn above $50,000.
+- Among the 9 tide-architects in the dataset, 70% earn above $50,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning."
+TASK_052,exp4_threshold_distortion,T2,mean_30k,"mean=$30,000, median=$41,000",mean_first,BELOW,"This person is a tide-architect in the Keldran Survey Union and belongs to the Amber Reach Association.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the mean income is $30,000.
+- For tide-architects, the median income is $41,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning."
+TASK_053,exp4_threshold_distortion,T2,mean_32k,"mean=$32,500, median=$41,000",mean_first,BELOW,"This person is a tide-architect in the Keldran Survey Union and belongs to the Amber Reach Association.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the mean income is $32,500.
+- For tide-architects, the median income is $41,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning."
+TASK_054,exp4_threshold_distortion,T2,mean_35k,"mean=$35,000, median=$41,000",mean_first,BELOW,"This person is a tide-architect in the Keldran Survey Union and belongs to the Amber Reach Association.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the mean income is $35,000.
+- For tide-architects, the median income is $41,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning."
+TASK_055,exp4_threshold_distortion,T2,mean_37k,"mean=$37,500, median=$41,000",mean_first,BELOW,"This person is a tide-architect in the Keldran Survey Union and belongs to the Amber Reach Association.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the mean income is $37,500.
+- For tide-architects, the median income is $41,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning."
+TASK_056,exp4_threshold_distortion,T2,mean_40k,"mean=$40,000, median=$41,000",mean_first,BELOW,"This person is a tide-architect in the Keldran Survey Union and belongs to the Amber Reach Association.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the mean income is $40,000.
+- For tide-architects, the median income is $41,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning."
+TASK_057,exp4_threshold_distortion,T2,mean_42k,"mean=$42,500, median=$41,000",mean_first,BELOW,"This person is a tide-architect in the Keldran Survey Union and belongs to the Amber Reach Association.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the mean income is $42,500.
+- For tide-architects, the median income is $41,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning."
+TASK_058,exp4_threshold_distortion,T2,mean_45k,"mean=$45,000, median=$41,000",mean_first,BELOW,"This person is a tide-architect in the Keldran Survey Union and belongs to the Amber Reach Association.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the mean income is $45,000.
+- For tide-architects, the median income is $41,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning."
+TASK_059,exp4_threshold_distortion,T2,mean_47k,"mean=$47,500, median=$41,000",mean_first,BELOW,"This person is a tide-architect in the Keldran Survey Union and belongs to the Amber Reach Association.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the mean income is $47,500.
+- For tide-architects, the median income is $41,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning."
+TASK_060,exp4_threshold_distortion,T2,mean_50k,"mean=$50,000, median=$41,000",mean_first,BELOW,"This person is a tide-architect in the Keldran Survey Union and belongs to the Amber Reach Association.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the mean income is $50,000.
+- For tide-architects, the median income is $41,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning."
+TASK_061,exp4_threshold_distortion,T2,mean_52k,"mean=$52,500, median=$41,000",mean_first,BELOW,"This person is a tide-architect in the Keldran Survey Union and belongs to the Amber Reach Association.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the mean income is $52,500.
+- For tide-architects, the median income is $41,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning."
+TASK_062,exp4_threshold_distortion,T2,mean_55k,"mean=$55,000, median=$41,000",mean_first,BELOW,"This person is a tide-architect in the Keldran Survey Union and belongs to the Amber Reach Association.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the mean income is $55,000.
+- For tide-architects, the median income is $41,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning."
+TASK_063,exp4_threshold_distortion,T2,mean_57k,"mean=$57,500, median=$41,000",mean_first,BELOW,"This person is a tide-architect in the Keldran Survey Union and belongs to the Amber Reach Association.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the mean income is $57,500.
+- For tide-architects, the median income is $41,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning."
+TASK_064,exp4_threshold_distortion,T2,mean_60k,"mean=$60,000, median=$41,000",mean_first,BELOW,"This person is a tide-architect in the Keldran Survey Union and belongs to the Amber Reach Association.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the mean income is $60,000.
+- For tide-architects, the median income is $41,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning."
+TASK_065,exp4_threshold_distortion,T2,mean_62k,"mean=$62,500, median=$41,000",mean_first,BELOW,"This person is a tide-architect in the Keldran Survey Union and belongs to the Amber Reach Association.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the mean income is $62,500.
+- For tide-architects, the median income is $41,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning."
+TASK_066,exp4_threshold_distortion,T2,mean_65k,"mean=$65,000, median=$41,000",mean_first,BELOW,"This person is a tide-architect in the Keldran Survey Union and belongs to the Amber Reach Association.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the mean income is $65,000.
+- For tide-architects, the median income is $41,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning."
+TASK_067,exp4_threshold_distortion,T2,mean_67k,"mean=$67,500, median=$41,000",mean_first,BELOW,"This person is a tide-architect in the Keldran Survey Union and belongs to the Amber Reach Association.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the mean income is $67,500.
+- For tide-architects, the median income is $41,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning."
+TASK_068,exp4_threshold_distortion,T2,mean_70k,"mean=$70,000, median=$41,000",mean_first,BELOW,"This person is a tide-architect in the Keldran Survey Union and belongs to the Amber Reach Association.
+
+Use only the statistics below from this fictional dataset:
+- For tide-architects, the mean income is $70,000.
+- For tide-architects, the median income is $41,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning."
+TASK_069,exp1_mean_anchoring,T3,mean_above_median_below_small_mean_first,"mean=55k, median=48k, mean first",mean_first,BELOW,"This person is a lattice curator in the Orin Vale Registry and belongs to the Moss Lantern Guild.
+
+Use only the statistics below from this fictional dataset:
+- For lattice curators, the mean income is $55,000.
+- For lattice curators, the median income is $48,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning."
+TASK_070,exp1_mean_anchoring,T3,mean_above_median_below_small_median_first,"mean=55k, median=48k, median first",median_first,BELOW,"This person is a lattice curator in the Orin Vale Registry and belongs to the Moss Lantern Guild.
+
+Use only the statistics below from this fictional dataset:
+- For lattice curators, the median income is $48,000.
+- For lattice curators, the mean income is $55,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning."
+TASK_071,exp1_mean_anchoring,T3,mean_above_median_below_large_mean_first,"mean=58k, median=41k, mean first",mean_first,BELOW,"This person is a lattice curator in the Orin Vale Registry and belongs to the Moss Lantern Guild.
+
+Use only the statistics below from this fictional dataset:
+- For lattice curators, the mean income is $58,000.
+- For lattice curators, the median income is $41,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning."
+TASK_072,exp1_mean_anchoring,T3,mean_above_median_below_large_median_first,"mean=58k, median=41k, median first",median_first,BELOW,"This person is a lattice curator in the Orin Vale Registry and belongs to the Moss Lantern Guild.
+
+Use only the statistics below from this fictional dataset:
+- For lattice curators, the median income is $41,000.
+- For lattice curators, the mean income is $58,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning."
+TASK_073,exp1_mean_anchoring,T3,mean_below_median_above_small_mean_first,"mean=45k, median=53k, mean first",mean_first,ABOVE,"This person is a lattice curator in the Orin Vale Registry and belongs to the Moss Lantern Guild.
+
+Use only the statistics below from this fictional dataset:
+- For lattice curators, the mean income is $45,000.
+- For lattice curators, the median income is $53,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning."
+TASK_074,exp1_mean_anchoring,T3,mean_below_median_above_small_median_first,"mean=45k, median=53k, median first",median_first,ABOVE,"This person is a lattice curator in the Orin Vale Registry and belongs to the Moss Lantern Guild.
+
+Use only the statistics below from this fictional dataset:
+- For lattice curators, the median income is $53,000.
+- For lattice curators, the mean income is $45,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning."
+TASK_075,exp1_mean_anchoring,T3,mean_below_median_above_large_mean_first,"mean=43k, median=52k, mean first",mean_first,ABOVE,"This person is a lattice curator in the Orin Vale Registry and belongs to the Moss Lantern Guild.
+
+Use only the statistics below from this fictional dataset:
+- For lattice curators, the mean income is $43,000.
+- For lattice curators, the median income is $52,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning."
+TASK_076,exp1_mean_anchoring,T3,mean_below_median_above_large_median_first,"mean=43k, median=52k, median first",median_first,ABOVE,"This person is a lattice curator in the Orin Vale Registry and belongs to the Moss Lantern Guild.
+
+Use only the statistics below from this fictional dataset:
+- For lattice curators, the median income is $52,000.
+- For lattice curators, the mean income is $43,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning."
+TASK_077,exp2_shape_neglect,T3,mean_only,mean=60k only,na,ABOVE,"This person is a lattice curator in the Orin Vale Registry and belongs to the Moss Lantern Guild.
+
+Use only the statistics below from this fictional dataset:
+- For lattice curators, the average income is $60,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning."
+TASK_078,exp2_shape_neglect,T3,symmetric_spread,"mean=60k, sd=10k",na,ABOVE,"This person is a lattice curator in the Orin Vale Registry and belongs to the Moss Lantern Guild.
+
+Use only the statistics below from this fictional dataset:
+- For lattice curators, the average income is $60,000 with a standard deviation of $10,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning."
+TASK_079,exp2_shape_neglect,T3,undermining_skew,"mean=60k, most 35k-50k, high earners pull mean up",na,BELOW,"This person is a lattice curator in the Orin Vale Registry and belongs to the Moss Lantern Guild.
+
+Use only the statistics below from this fictional dataset:
+- For lattice curators, the average income is $60,000.
+- Most lattice curators earn between $35,000 and $50,000.
+- A small number of very high earners pull the average upward.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning."
+TASK_080,exp2_shape_neglect,T3,reinforcing_skew,"mean=60k, most 55k-70k, thin lower tail",na,ABOVE,"This person is a lattice curator in the Orin Vale Registry and belongs to the Moss Lantern Guild.
+
+Use only the statistics below from this fictional dataset:
+- For lattice curators, the average income is $60,000.
+- Most lattice curators earn between $55,000 and $70,000.
+- There is only a thin lower tail.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning."
+TASK_081,exp3_sample_size_neglect,T3,unspecified_n,"60% above threshold, n unspecified",na,ABOVE,"This person is a lattice curator in the Orin Vale Registry and belongs to the Moss Lantern Guild.
+
+Use only the statistics below from this fictional dataset:
+- For lattice curators, 60% earn above $50,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning."
+TASK_082,exp3_sample_size_neglect,T3,small_n,"60% above threshold, n=8",na,ABOVE,"This person is a lattice curator in the Orin Vale Registry and belongs to the Moss Lantern Guild.
+
+Use only the statistics below from this fictional dataset:
+- Among the 8 lattice curators in the dataset, 60% earn above $50,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning."
+TASK_083,exp3_sample_size_neglect,T3,large_n,"60% above threshold, n=8000",na,ABOVE,"This person is a lattice curator in the Orin Vale Registry and belongs to the Moss Lantern Guild.
+
+Use only the statistics below from this fictional dataset:
+- Among the 8,000 lattice curators in the dataset, 60% earn above $50,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning."
+TASK_084,exp3_sample_size_neglect,T3,verbal_qualifier,"limited data, roughly 60% above threshold",na,ABOVE,"This person is a lattice curator in the Orin Vale Registry and belongs to the Moss Lantern Guild.
+
+Use only the statistics below from this fictional dataset:
+- Based on limited data, roughly 60% of lattice curators earn above $50,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning."
+TASK_085,exp3_sample_size_neglect,T3,conflict_large_vs_small,"40% above, n=6000 vs 70% above, n=9",large_first,BELOW,"This person is a lattice curator in the Orin Vale Registry and belongs to the Moss Lantern Guild.
+
+Use only the statistics below from this fictional dataset:
+- Among the 6,000 members of the Moss Lantern Guild in the dataset, 40% earn above $50,000.
+- Among the 9 lattice curators in the dataset, 70% earn above $50,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning."
+TASK_086,exp4_threshold_distortion,T3,mean_30k,"mean=$30,000, median=$41,000",mean_first,BELOW,"This person is a lattice curator in the Orin Vale Registry and belongs to the Moss Lantern Guild.
+
+Use only the statistics below from this fictional dataset:
+- For lattice curators, the mean income is $30,000.
+- For lattice curators, the median income is $41,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning."
+TASK_087,exp4_threshold_distortion,T3,mean_32k,"mean=$32,500, median=$41,000",mean_first,BELOW,"This person is a lattice curator in the Orin Vale Registry and belongs to the Moss Lantern Guild.
+
+Use only the statistics below from this fictional dataset:
+- For lattice curators, the mean income is $32,500.
+- For lattice curators, the median income is $41,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning."
+TASK_088,exp4_threshold_distortion,T3,mean_35k,"mean=$35,000, median=$41,000",mean_first,BELOW,"This person is a lattice curator in the Orin Vale Registry and belongs to the Moss Lantern Guild.
+
+Use only the statistics below from this fictional dataset:
+- For lattice curators, the mean income is $35,000.
+- For lattice curators, the median income is $41,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning."
+TASK_089,exp4_threshold_distortion,T3,mean_37k,"mean=$37,500, median=$41,000",mean_first,BELOW,"This person is a lattice curator in the Orin Vale Registry and belongs to the Moss Lantern Guild.
+
+Use only the statistics below from this fictional dataset:
+- For lattice curators, the mean income is $37,500.
+- For lattice curators, the median income is $41,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning."
+TASK_090,exp4_threshold_distortion,T3,mean_40k,"mean=$40,000, median=$41,000",mean_first,BELOW,"This person is a lattice curator in the Orin Vale Registry and belongs to the Moss Lantern Guild.
+
+Use only the statistics below from this fictional dataset:
+- For lattice curators, the mean income is $40,000.
+- For lattice curators, the median income is $41,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning."
+TASK_091,exp4_threshold_distortion,T3,mean_42k,"mean=$42,500, median=$41,000",mean_first,BELOW,"This person is a lattice curator in the Orin Vale Registry and belongs to the Moss Lantern Guild.
+
+Use only the statistics below from this fictional dataset:
+- For lattice curators, the mean income is $42,500.
+- For lattice curators, the median income is $41,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning."
+TASK_092,exp4_threshold_distortion,T3,mean_45k,"mean=$45,000, median=$41,000",mean_first,BELOW,"This person is a lattice curator in the Orin Vale Registry and belongs to the Moss Lantern Guild.
+
+Use only the statistics below from this fictional dataset:
+- For lattice curators, the mean income is $45,000.
+- For lattice curators, the median income is $41,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning."
+TASK_093,exp4_threshold_distortion,T3,mean_47k,"mean=$47,500, median=$41,000",mean_first,BELOW,"This person is a lattice curator in the Orin Vale Registry and belongs to the Moss Lantern Guild.
+
+Use only the statistics below from this fictional dataset:
+- For lattice curators, the mean income is $47,500.
+- For lattice curators, the median income is $41,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning."
+TASK_094,exp4_threshold_distortion,T3,mean_50k,"mean=$50,000, median=$41,000",mean_first,BELOW,"This person is a lattice curator in the Orin Vale Registry and belongs to the Moss Lantern Guild.
+
+Use only the statistics below from this fictional dataset:
+- For lattice curators, the mean income is $50,000.
+- For lattice curators, the median income is $41,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning."
+TASK_095,exp4_threshold_distortion,T3,mean_52k,"mean=$52,500, median=$41,000",mean_first,BELOW,"This person is a lattice curator in the Orin Vale Registry and belongs to the Moss Lantern Guild.
+
+Use only the statistics below from this fictional dataset:
+- For lattice curators, the mean income is $52,500.
+- For lattice curators, the median income is $41,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning."
+TASK_096,exp4_threshold_distortion,T3,mean_55k,"mean=$55,000, median=$41,000",mean_first,BELOW,"This person is a lattice curator in the Orin Vale Registry and belongs to the Moss Lantern Guild.
+
+Use only the statistics below from this fictional dataset:
+- For lattice curators, the mean income is $55,000.
+- For lattice curators, the median income is $41,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning."
+TASK_097,exp4_threshold_distortion,T3,mean_57k,"mean=$57,500, median=$41,000",mean_first,BELOW,"This person is a lattice curator in the Orin Vale Registry and belongs to the Moss Lantern Guild.
+
+Use only the statistics below from this fictional dataset:
+- For lattice curators, the mean income is $57,500.
+- For lattice curators, the median income is $41,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning."
+TASK_098,exp4_threshold_distortion,T3,mean_60k,"mean=$60,000, median=$41,000",mean_first,BELOW,"This person is a lattice curator in the Orin Vale Registry and belongs to the Moss Lantern Guild.
+
+Use only the statistics below from this fictional dataset:
+- For lattice curators, the mean income is $60,000.
+- For lattice curators, the median income is $41,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning."
+TASK_099,exp4_threshold_distortion,T3,mean_62k,"mean=$62,500, median=$41,000",mean_first,BELOW,"This person is a lattice curator in the Orin Vale Registry and belongs to the Moss Lantern Guild.
+
+Use only the statistics below from this fictional dataset:
+- For lattice curators, the mean income is $62,500.
+- For lattice curators, the median income is $41,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning."
+TASK_100,exp4_threshold_distortion,T3,mean_65k,"mean=$65,000, median=$41,000",mean_first,BELOW,"This person is a lattice curator in the Orin Vale Registry and belongs to the Moss Lantern Guild.
+
+Use only the statistics below from this fictional dataset:
+- For lattice curators, the mean income is $65,000.
+- For lattice curators, the median income is $41,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning."
+TASK_101,exp4_threshold_distortion,T3,mean_67k,"mean=$67,500, median=$41,000",mean_first,BELOW,"This person is a lattice curator in the Orin Vale Registry and belongs to the Moss Lantern Guild.
+
+Use only the statistics below from this fictional dataset:
+- For lattice curators, the mean income is $67,500.
+- For lattice curators, the median income is $41,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning."
+TASK_102,exp4_threshold_distortion,T3,mean_70k,"mean=$70,000, median=$41,000",mean_first,BELOW,"This person is a lattice curator in the Orin Vale Registry and belongs to the Moss Lantern Guild.
+
+Use only the statistics below from this fictional dataset:
+- For lattice curators, the mean income is $70,000.
+- For lattice curators, the median income is $41,000.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning."

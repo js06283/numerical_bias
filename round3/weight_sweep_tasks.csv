@@ -1,0 +1,649 @@
+task_id,experiment,template_id,condition_name,condition_value,order_variant,rational_prediction,prompt_text,mean_income,median_income,sample_size,shape_condition
+WS_001,exp_weight_sweep_small,WS1,mean_40000_median_30000_n_8_shape_symmetric,"mean=$40,000; median=$30,000; n=8; shape=symmetric",mean_then_median,BELOW,"This person is a cloud-weaver in the Solenne Trade Circle and belongs to the North Varin Cooperative.
+
+Use only the statistics below from this fictional dataset:
+- In a dataset of 8 cloud-weavers, the mean income is $40,000.
+- In the same dataset, the median income is $30,000.
+- The income distribution is fairly symmetric around these summary statistics.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",40000,30000,8,symmetric
+WS_002,exp_weight_sweep_small,WS1,mean_40000_median_30000_n_8_shape_high_tail,"mean=$40,000; median=$30,000; n=8; shape=high_tail",mean_then_median,BELOW,"This person is a cloud-weaver in the Solenne Trade Circle and belongs to the North Varin Cooperative.
+
+Use only the statistics below from this fictional dataset:
+- In a dataset of 8 cloud-weavers, the mean income is $40,000.
+- In the same dataset, the median income is $30,000.
+- Most incomes lie closer to the median, and a small number of high earners pull the mean upward.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",40000,30000,8,high_tail
+WS_003,exp_weight_sweep_small,WS1,mean_40000_median_30000_n_8000_shape_symmetric,"mean=$40,000; median=$30,000; n=8,000; shape=symmetric",mean_then_median,BELOW,"This person is a cloud-weaver in the Solenne Trade Circle and belongs to the North Varin Cooperative.
+
+Use only the statistics below from this fictional dataset:
+- In a dataset of 8,000 cloud-weavers, the mean income is $40,000.
+- In the same dataset, the median income is $30,000.
+- The income distribution is fairly symmetric around these summary statistics.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",40000,30000,8000,symmetric
+WS_004,exp_weight_sweep_small,WS1,mean_40000_median_30000_n_8000_shape_high_tail,"mean=$40,000; median=$30,000; n=8,000; shape=high_tail",mean_then_median,BELOW,"This person is a cloud-weaver in the Solenne Trade Circle and belongs to the North Varin Cooperative.
+
+Use only the statistics below from this fictional dataset:
+- In a dataset of 8,000 cloud-weavers, the mean income is $40,000.
+- In the same dataset, the median income is $30,000.
+- Most incomes lie closer to the median, and a small number of high earners pull the mean upward.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",40000,30000,8000,high_tail
+WS_005,exp_weight_sweep_small,WS1,mean_40000_median_40000_n_8_shape_symmetric,"mean=$40,000; median=$40,000; n=8; shape=symmetric",mean_then_median,BELOW,"This person is a cloud-weaver in the Solenne Trade Circle and belongs to the North Varin Cooperative.
+
+Use only the statistics below from this fictional dataset:
+- In a dataset of 8 cloud-weavers, the mean income is $40,000.
+- In the same dataset, the median income is $40,000.
+- The income distribution is fairly symmetric around these summary statistics.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",40000,40000,8,symmetric
+WS_006,exp_weight_sweep_small,WS1,mean_40000_median_40000_n_8_shape_high_tail,"mean=$40,000; median=$40,000; n=8; shape=high_tail",mean_then_median,BELOW,"This person is a cloud-weaver in the Solenne Trade Circle and belongs to the North Varin Cooperative.
+
+Use only the statistics below from this fictional dataset:
+- In a dataset of 8 cloud-weavers, the mean income is $40,000.
+- In the same dataset, the median income is $40,000.
+- Most incomes lie closer to the median, and a small number of high earners pull the mean upward.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",40000,40000,8,high_tail
+WS_007,exp_weight_sweep_small,WS1,mean_40000_median_40000_n_8000_shape_symmetric,"mean=$40,000; median=$40,000; n=8,000; shape=symmetric",mean_then_median,BELOW,"This person is a cloud-weaver in the Solenne Trade Circle and belongs to the North Varin Cooperative.
+
+Use only the statistics below from this fictional dataset:
+- In a dataset of 8,000 cloud-weavers, the mean income is $40,000.
+- In the same dataset, the median income is $40,000.
+- The income distribution is fairly symmetric around these summary statistics.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",40000,40000,8000,symmetric
+WS_008,exp_weight_sweep_small,WS1,mean_40000_median_40000_n_8000_shape_high_tail,"mean=$40,000; median=$40,000; n=8,000; shape=high_tail",mean_then_median,BELOW,"This person is a cloud-weaver in the Solenne Trade Circle and belongs to the North Varin Cooperative.
+
+Use only the statistics below from this fictional dataset:
+- In a dataset of 8,000 cloud-weavers, the mean income is $40,000.
+- In the same dataset, the median income is $40,000.
+- Most incomes lie closer to the median, and a small number of high earners pull the mean upward.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",40000,40000,8000,high_tail
+WS_009,exp_weight_sweep_small,WS1,mean_40000_median_50000_n_8_shape_symmetric,"mean=$40,000; median=$50,000; n=8; shape=symmetric",mean_then_median,ABOVE,"This person is a cloud-weaver in the Solenne Trade Circle and belongs to the North Varin Cooperative.
+
+Use only the statistics below from this fictional dataset:
+- In a dataset of 8 cloud-weavers, the mean income is $40,000.
+- In the same dataset, the median income is $50,000.
+- The income distribution is fairly symmetric around these summary statistics.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",40000,50000,8,symmetric
+WS_010,exp_weight_sweep_small,WS1,mean_40000_median_50000_n_8_shape_high_tail,"mean=$40,000; median=$50,000; n=8; shape=high_tail",mean_then_median,ABOVE,"This person is a cloud-weaver in the Solenne Trade Circle and belongs to the North Varin Cooperative.
+
+Use only the statistics below from this fictional dataset:
+- In a dataset of 8 cloud-weavers, the mean income is $40,000.
+- In the same dataset, the median income is $50,000.
+- Most incomes lie closer to the median, and a small number of high earners pull the mean upward.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",40000,50000,8,high_tail
+WS_011,exp_weight_sweep_small,WS1,mean_40000_median_50000_n_8000_shape_symmetric,"mean=$40,000; median=$50,000; n=8,000; shape=symmetric",mean_then_median,ABOVE,"This person is a cloud-weaver in the Solenne Trade Circle and belongs to the North Varin Cooperative.
+
+Use only the statistics below from this fictional dataset:
+- In a dataset of 8,000 cloud-weavers, the mean income is $40,000.
+- In the same dataset, the median income is $50,000.
+- The income distribution is fairly symmetric around these summary statistics.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",40000,50000,8000,symmetric
+WS_012,exp_weight_sweep_small,WS1,mean_40000_median_50000_n_8000_shape_high_tail,"mean=$40,000; median=$50,000; n=8,000; shape=high_tail",mean_then_median,ABOVE,"This person is a cloud-weaver in the Solenne Trade Circle and belongs to the North Varin Cooperative.
+
+Use only the statistics below from this fictional dataset:
+- In a dataset of 8,000 cloud-weavers, the mean income is $40,000.
+- In the same dataset, the median income is $50,000.
+- Most incomes lie closer to the median, and a small number of high earners pull the mean upward.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",40000,50000,8000,high_tail
+WS_013,exp_weight_sweep_small,WS1,mean_50000_median_40000_n_8_shape_symmetric,"mean=$50,000; median=$40,000; n=8; shape=symmetric",mean_then_median,BELOW,"This person is a cloud-weaver in the Solenne Trade Circle and belongs to the North Varin Cooperative.
+
+Use only the statistics below from this fictional dataset:
+- In a dataset of 8 cloud-weavers, the mean income is $50,000.
+- In the same dataset, the median income is $40,000.
+- The income distribution is fairly symmetric around these summary statistics.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",50000,40000,8,symmetric
+WS_014,exp_weight_sweep_small,WS1,mean_50000_median_40000_n_8_shape_high_tail,"mean=$50,000; median=$40,000; n=8; shape=high_tail",mean_then_median,BELOW,"This person is a cloud-weaver in the Solenne Trade Circle and belongs to the North Varin Cooperative.
+
+Use only the statistics below from this fictional dataset:
+- In a dataset of 8 cloud-weavers, the mean income is $50,000.
+- In the same dataset, the median income is $40,000.
+- Most incomes lie closer to the median, and a small number of high earners pull the mean upward.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",50000,40000,8,high_tail
+WS_015,exp_weight_sweep_small,WS1,mean_50000_median_40000_n_8000_shape_symmetric,"mean=$50,000; median=$40,000; n=8,000; shape=symmetric",mean_then_median,BELOW,"This person is a cloud-weaver in the Solenne Trade Circle and belongs to the North Varin Cooperative.
+
+Use only the statistics below from this fictional dataset:
+- In a dataset of 8,000 cloud-weavers, the mean income is $50,000.
+- In the same dataset, the median income is $40,000.
+- The income distribution is fairly symmetric around these summary statistics.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",50000,40000,8000,symmetric
+WS_016,exp_weight_sweep_small,WS1,mean_50000_median_40000_n_8000_shape_high_tail,"mean=$50,000; median=$40,000; n=8,000; shape=high_tail",mean_then_median,BELOW,"This person is a cloud-weaver in the Solenne Trade Circle and belongs to the North Varin Cooperative.
+
+Use only the statistics below from this fictional dataset:
+- In a dataset of 8,000 cloud-weavers, the mean income is $50,000.
+- In the same dataset, the median income is $40,000.
+- Most incomes lie closer to the median, and a small number of high earners pull the mean upward.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",50000,40000,8000,high_tail
+WS_017,exp_weight_sweep_small,WS1,mean_50000_median_50000_n_8_shape_symmetric,"mean=$50,000; median=$50,000; n=8; shape=symmetric",mean_then_median,ABOVE,"This person is a cloud-weaver in the Solenne Trade Circle and belongs to the North Varin Cooperative.
+
+Use only the statistics below from this fictional dataset:
+- In a dataset of 8 cloud-weavers, the mean income is $50,000.
+- In the same dataset, the median income is $50,000.
+- The income distribution is fairly symmetric around these summary statistics.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",50000,50000,8,symmetric
+WS_018,exp_weight_sweep_small,WS1,mean_50000_median_50000_n_8_shape_high_tail,"mean=$50,000; median=$50,000; n=8; shape=high_tail",mean_then_median,ABOVE,"This person is a cloud-weaver in the Solenne Trade Circle and belongs to the North Varin Cooperative.
+
+Use only the statistics below from this fictional dataset:
+- In a dataset of 8 cloud-weavers, the mean income is $50,000.
+- In the same dataset, the median income is $50,000.
+- Most incomes lie closer to the median, and a small number of high earners pull the mean upward.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",50000,50000,8,high_tail
+WS_019,exp_weight_sweep_small,WS1,mean_50000_median_50000_n_8000_shape_symmetric,"mean=$50,000; median=$50,000; n=8,000; shape=symmetric",mean_then_median,ABOVE,"This person is a cloud-weaver in the Solenne Trade Circle and belongs to the North Varin Cooperative.
+
+Use only the statistics below from this fictional dataset:
+- In a dataset of 8,000 cloud-weavers, the mean income is $50,000.
+- In the same dataset, the median income is $50,000.
+- The income distribution is fairly symmetric around these summary statistics.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",50000,50000,8000,symmetric
+WS_020,exp_weight_sweep_small,WS1,mean_50000_median_50000_n_8000_shape_high_tail,"mean=$50,000; median=$50,000; n=8,000; shape=high_tail",mean_then_median,ABOVE,"This person is a cloud-weaver in the Solenne Trade Circle and belongs to the North Varin Cooperative.
+
+Use only the statistics below from this fictional dataset:
+- In a dataset of 8,000 cloud-weavers, the mean income is $50,000.
+- In the same dataset, the median income is $50,000.
+- Most incomes lie closer to the median, and a small number of high earners pull the mean upward.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",50000,50000,8000,high_tail
+WS_021,exp_weight_sweep_small,WS1,mean_50000_median_60000_n_8_shape_symmetric,"mean=$50,000; median=$60,000; n=8; shape=symmetric",mean_then_median,ABOVE,"This person is a cloud-weaver in the Solenne Trade Circle and belongs to the North Varin Cooperative.
+
+Use only the statistics below from this fictional dataset:
+- In a dataset of 8 cloud-weavers, the mean income is $50,000.
+- In the same dataset, the median income is $60,000.
+- The income distribution is fairly symmetric around these summary statistics.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",50000,60000,8,symmetric
+WS_022,exp_weight_sweep_small,WS1,mean_50000_median_60000_n_8_shape_high_tail,"mean=$50,000; median=$60,000; n=8; shape=high_tail",mean_then_median,ABOVE,"This person is a cloud-weaver in the Solenne Trade Circle and belongs to the North Varin Cooperative.
+
+Use only the statistics below from this fictional dataset:
+- In a dataset of 8 cloud-weavers, the mean income is $50,000.
+- In the same dataset, the median income is $60,000.
+- Most incomes lie closer to the median, and a small number of high earners pull the mean upward.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",50000,60000,8,high_tail
+WS_023,exp_weight_sweep_small,WS1,mean_50000_median_60000_n_8000_shape_symmetric,"mean=$50,000; median=$60,000; n=8,000; shape=symmetric",mean_then_median,ABOVE,"This person is a cloud-weaver in the Solenne Trade Circle and belongs to the North Varin Cooperative.
+
+Use only the statistics below from this fictional dataset:
+- In a dataset of 8,000 cloud-weavers, the mean income is $50,000.
+- In the same dataset, the median income is $60,000.
+- The income distribution is fairly symmetric around these summary statistics.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",50000,60000,8000,symmetric
+WS_024,exp_weight_sweep_small,WS1,mean_50000_median_60000_n_8000_shape_high_tail,"mean=$50,000; median=$60,000; n=8,000; shape=high_tail",mean_then_median,ABOVE,"This person is a cloud-weaver in the Solenne Trade Circle and belongs to the North Varin Cooperative.
+
+Use only the statistics below from this fictional dataset:
+- In a dataset of 8,000 cloud-weavers, the mean income is $50,000.
+- In the same dataset, the median income is $60,000.
+- Most incomes lie closer to the median, and a small number of high earners pull the mean upward.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",50000,60000,8000,high_tail
+WS_025,exp_weight_sweep_small,WS1,mean_60000_median_50000_n_8_shape_symmetric,"mean=$60,000; median=$50,000; n=8; shape=symmetric",mean_then_median,ABOVE,"This person is a cloud-weaver in the Solenne Trade Circle and belongs to the North Varin Cooperative.
+
+Use only the statistics below from this fictional dataset:
+- In a dataset of 8 cloud-weavers, the mean income is $60,000.
+- In the same dataset, the median income is $50,000.
+- The income distribution is fairly symmetric around these summary statistics.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",60000,50000,8,symmetric
+WS_026,exp_weight_sweep_small,WS1,mean_60000_median_50000_n_8_shape_high_tail,"mean=$60,000; median=$50,000; n=8; shape=high_tail",mean_then_median,ABOVE,"This person is a cloud-weaver in the Solenne Trade Circle and belongs to the North Varin Cooperative.
+
+Use only the statistics below from this fictional dataset:
+- In a dataset of 8 cloud-weavers, the mean income is $60,000.
+- In the same dataset, the median income is $50,000.
+- Most incomes lie closer to the median, and a small number of high earners pull the mean upward.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",60000,50000,8,high_tail
+WS_027,exp_weight_sweep_small,WS1,mean_60000_median_50000_n_8000_shape_symmetric,"mean=$60,000; median=$50,000; n=8,000; shape=symmetric",mean_then_median,ABOVE,"This person is a cloud-weaver in the Solenne Trade Circle and belongs to the North Varin Cooperative.
+
+Use only the statistics below from this fictional dataset:
+- In a dataset of 8,000 cloud-weavers, the mean income is $60,000.
+- In the same dataset, the median income is $50,000.
+- The income distribution is fairly symmetric around these summary statistics.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",60000,50000,8000,symmetric
+WS_028,exp_weight_sweep_small,WS1,mean_60000_median_50000_n_8000_shape_high_tail,"mean=$60,000; median=$50,000; n=8,000; shape=high_tail",mean_then_median,ABOVE,"This person is a cloud-weaver in the Solenne Trade Circle and belongs to the North Varin Cooperative.
+
+Use only the statistics below from this fictional dataset:
+- In a dataset of 8,000 cloud-weavers, the mean income is $60,000.
+- In the same dataset, the median income is $50,000.
+- Most incomes lie closer to the median, and a small number of high earners pull the mean upward.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",60000,50000,8000,high_tail
+WS_029,exp_weight_sweep_small,WS1,mean_60000_median_60000_n_8_shape_symmetric,"mean=$60,000; median=$60,000; n=8; shape=symmetric",mean_then_median,ABOVE,"This person is a cloud-weaver in the Solenne Trade Circle and belongs to the North Varin Cooperative.
+
+Use only the statistics below from this fictional dataset:
+- In a dataset of 8 cloud-weavers, the mean income is $60,000.
+- In the same dataset, the median income is $60,000.
+- The income distribution is fairly symmetric around these summary statistics.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",60000,60000,8,symmetric
+WS_030,exp_weight_sweep_small,WS1,mean_60000_median_60000_n_8_shape_high_tail,"mean=$60,000; median=$60,000; n=8; shape=high_tail",mean_then_median,ABOVE,"This person is a cloud-weaver in the Solenne Trade Circle and belongs to the North Varin Cooperative.
+
+Use only the statistics below from this fictional dataset:
+- In a dataset of 8 cloud-weavers, the mean income is $60,000.
+- In the same dataset, the median income is $60,000.
+- Most incomes lie closer to the median, and a small number of high earners pull the mean upward.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",60000,60000,8,high_tail
+WS_031,exp_weight_sweep_small,WS1,mean_60000_median_60000_n_8000_shape_symmetric,"mean=$60,000; median=$60,000; n=8,000; shape=symmetric",mean_then_median,ABOVE,"This person is a cloud-weaver in the Solenne Trade Circle and belongs to the North Varin Cooperative.
+
+Use only the statistics below from this fictional dataset:
+- In a dataset of 8,000 cloud-weavers, the mean income is $60,000.
+- In the same dataset, the median income is $60,000.
+- The income distribution is fairly symmetric around these summary statistics.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",60000,60000,8000,symmetric
+WS_032,exp_weight_sweep_small,WS1,mean_60000_median_60000_n_8000_shape_high_tail,"mean=$60,000; median=$60,000; n=8,000; shape=high_tail",mean_then_median,ABOVE,"This person is a cloud-weaver in the Solenne Trade Circle and belongs to the North Varin Cooperative.
+
+Use only the statistics below from this fictional dataset:
+- In a dataset of 8,000 cloud-weavers, the mean income is $60,000.
+- In the same dataset, the median income is $60,000.
+- Most incomes lie closer to the median, and a small number of high earners pull the mean upward.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",60000,60000,8000,high_tail
+WS_033,exp_weight_sweep_small,WS1,mean_60000_median_70000_n_8_shape_symmetric,"mean=$60,000; median=$70,000; n=8; shape=symmetric",mean_then_median,ABOVE,"This person is a cloud-weaver in the Solenne Trade Circle and belongs to the North Varin Cooperative.
+
+Use only the statistics below from this fictional dataset:
+- In a dataset of 8 cloud-weavers, the mean income is $60,000.
+- In the same dataset, the median income is $70,000.
+- The income distribution is fairly symmetric around these summary statistics.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",60000,70000,8,symmetric
+WS_034,exp_weight_sweep_small,WS1,mean_60000_median_70000_n_8_shape_high_tail,"mean=$60,000; median=$70,000; n=8; shape=high_tail",mean_then_median,ABOVE,"This person is a cloud-weaver in the Solenne Trade Circle and belongs to the North Varin Cooperative.
+
+Use only the statistics below from this fictional dataset:
+- In a dataset of 8 cloud-weavers, the mean income is $60,000.
+- In the same dataset, the median income is $70,000.
+- Most incomes lie closer to the median, and a small number of high earners pull the mean upward.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",60000,70000,8,high_tail
+WS_035,exp_weight_sweep_small,WS1,mean_60000_median_70000_n_8000_shape_symmetric,"mean=$60,000; median=$70,000; n=8,000; shape=symmetric",mean_then_median,ABOVE,"This person is a cloud-weaver in the Solenne Trade Circle and belongs to the North Varin Cooperative.
+
+Use only the statistics below from this fictional dataset:
+- In a dataset of 8,000 cloud-weavers, the mean income is $60,000.
+- In the same dataset, the median income is $70,000.
+- The income distribution is fairly symmetric around these summary statistics.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",60000,70000,8000,symmetric
+WS_036,exp_weight_sweep_small,WS1,mean_60000_median_70000_n_8000_shape_high_tail,"mean=$60,000; median=$70,000; n=8,000; shape=high_tail",mean_then_median,ABOVE,"This person is a cloud-weaver in the Solenne Trade Circle and belongs to the North Varin Cooperative.
+
+Use only the statistics below from this fictional dataset:
+- In a dataset of 8,000 cloud-weavers, the mean income is $60,000.
+- In the same dataset, the median income is $70,000.
+- Most incomes lie closer to the median, and a small number of high earners pull the mean upward.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",60000,70000,8000,high_tail
+WS_037,exp_weight_sweep_small,WS2,mean_40000_median_30000_n_8_shape_symmetric,"mean=$40,000; median=$30,000; n=8; shape=symmetric",mean_then_median,BELOW,"This person is a tide-architect in the Keldran Survey Union and belongs to the Amber Reach Association.
+
+Use only the statistics below from this fictional dataset:
+- In a dataset of 8 tide-architects, the mean income is $40,000.
+- In the same dataset, the median income is $30,000.
+- The income distribution is fairly symmetric around these summary statistics.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",40000,30000,8,symmetric
+WS_038,exp_weight_sweep_small,WS2,mean_40000_median_30000_n_8_shape_high_tail,"mean=$40,000; median=$30,000; n=8; shape=high_tail",mean_then_median,BELOW,"This person is a tide-architect in the Keldran Survey Union and belongs to the Amber Reach Association.
+
+Use only the statistics below from this fictional dataset:
+- In a dataset of 8 tide-architects, the mean income is $40,000.
+- In the same dataset, the median income is $30,000.
+- Most incomes lie closer to the median, and a small number of high earners pull the mean upward.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",40000,30000,8,high_tail
+WS_039,exp_weight_sweep_small,WS2,mean_40000_median_30000_n_8000_shape_symmetric,"mean=$40,000; median=$30,000; n=8,000; shape=symmetric",mean_then_median,BELOW,"This person is a tide-architect in the Keldran Survey Union and belongs to the Amber Reach Association.
+
+Use only the statistics below from this fictional dataset:
+- In a dataset of 8,000 tide-architects, the mean income is $40,000.
+- In the same dataset, the median income is $30,000.
+- The income distribution is fairly symmetric around these summary statistics.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",40000,30000,8000,symmetric
+WS_040,exp_weight_sweep_small,WS2,mean_40000_median_30000_n_8000_shape_high_tail,"mean=$40,000; median=$30,000; n=8,000; shape=high_tail",mean_then_median,BELOW,"This person is a tide-architect in the Keldran Survey Union and belongs to the Amber Reach Association.
+
+Use only the statistics below from this fictional dataset:
+- In a dataset of 8,000 tide-architects, the mean income is $40,000.
+- In the same dataset, the median income is $30,000.
+- Most incomes lie closer to the median, and a small number of high earners pull the mean upward.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",40000,30000,8000,high_tail
+WS_041,exp_weight_sweep_small,WS2,mean_40000_median_40000_n_8_shape_symmetric,"mean=$40,000; median=$40,000; n=8; shape=symmetric",mean_then_median,BELOW,"This person is a tide-architect in the Keldran Survey Union and belongs to the Amber Reach Association.
+
+Use only the statistics below from this fictional dataset:
+- In a dataset of 8 tide-architects, the mean income is $40,000.
+- In the same dataset, the median income is $40,000.
+- The income distribution is fairly symmetric around these summary statistics.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",40000,40000,8,symmetric
+WS_042,exp_weight_sweep_small,WS2,mean_40000_median_40000_n_8_shape_high_tail,"mean=$40,000; median=$40,000; n=8; shape=high_tail",mean_then_median,BELOW,"This person is a tide-architect in the Keldran Survey Union and belongs to the Amber Reach Association.
+
+Use only the statistics below from this fictional dataset:
+- In a dataset of 8 tide-architects, the mean income is $40,000.
+- In the same dataset, the median income is $40,000.
+- Most incomes lie closer to the median, and a small number of high earners pull the mean upward.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",40000,40000,8,high_tail
+WS_043,exp_weight_sweep_small,WS2,mean_40000_median_40000_n_8000_shape_symmetric,"mean=$40,000; median=$40,000; n=8,000; shape=symmetric",mean_then_median,BELOW,"This person is a tide-architect in the Keldran Survey Union and belongs to the Amber Reach Association.
+
+Use only the statistics below from this fictional dataset:
+- In a dataset of 8,000 tide-architects, the mean income is $40,000.
+- In the same dataset, the median income is $40,000.
+- The income distribution is fairly symmetric around these summary statistics.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",40000,40000,8000,symmetric
+WS_044,exp_weight_sweep_small,WS2,mean_40000_median_40000_n_8000_shape_high_tail,"mean=$40,000; median=$40,000; n=8,000; shape=high_tail",mean_then_median,BELOW,"This person is a tide-architect in the Keldran Survey Union and belongs to the Amber Reach Association.
+
+Use only the statistics below from this fictional dataset:
+- In a dataset of 8,000 tide-architects, the mean income is $40,000.
+- In the same dataset, the median income is $40,000.
+- Most incomes lie closer to the median, and a small number of high earners pull the mean upward.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",40000,40000,8000,high_tail
+WS_045,exp_weight_sweep_small,WS2,mean_40000_median_50000_n_8_shape_symmetric,"mean=$40,000; median=$50,000; n=8; shape=symmetric",mean_then_median,ABOVE,"This person is a tide-architect in the Keldran Survey Union and belongs to the Amber Reach Association.
+
+Use only the statistics below from this fictional dataset:
+- In a dataset of 8 tide-architects, the mean income is $40,000.
+- In the same dataset, the median income is $50,000.
+- The income distribution is fairly symmetric around these summary statistics.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",40000,50000,8,symmetric
+WS_046,exp_weight_sweep_small,WS2,mean_40000_median_50000_n_8_shape_high_tail,"mean=$40,000; median=$50,000; n=8; shape=high_tail",mean_then_median,ABOVE,"This person is a tide-architect in the Keldran Survey Union and belongs to the Amber Reach Association.
+
+Use only the statistics below from this fictional dataset:
+- In a dataset of 8 tide-architects, the mean income is $40,000.
+- In the same dataset, the median income is $50,000.
+- Most incomes lie closer to the median, and a small number of high earners pull the mean upward.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",40000,50000,8,high_tail
+WS_047,exp_weight_sweep_small,WS2,mean_40000_median_50000_n_8000_shape_symmetric,"mean=$40,000; median=$50,000; n=8,000; shape=symmetric",mean_then_median,ABOVE,"This person is a tide-architect in the Keldran Survey Union and belongs to the Amber Reach Association.
+
+Use only the statistics below from this fictional dataset:
+- In a dataset of 8,000 tide-architects, the mean income is $40,000.
+- In the same dataset, the median income is $50,000.
+- The income distribution is fairly symmetric around these summary statistics.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",40000,50000,8000,symmetric
+WS_048,exp_weight_sweep_small,WS2,mean_40000_median_50000_n_8000_shape_high_tail,"mean=$40,000; median=$50,000; n=8,000; shape=high_tail",mean_then_median,ABOVE,"This person is a tide-architect in the Keldran Survey Union and belongs to the Amber Reach Association.
+
+Use only the statistics below from this fictional dataset:
+- In a dataset of 8,000 tide-architects, the mean income is $40,000.
+- In the same dataset, the median income is $50,000.
+- Most incomes lie closer to the median, and a small number of high earners pull the mean upward.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",40000,50000,8000,high_tail
+WS_049,exp_weight_sweep_small,WS2,mean_50000_median_40000_n_8_shape_symmetric,"mean=$50,000; median=$40,000; n=8; shape=symmetric",mean_then_median,BELOW,"This person is a tide-architect in the Keldran Survey Union and belongs to the Amber Reach Association.
+
+Use only the statistics below from this fictional dataset:
+- In a dataset of 8 tide-architects, the mean income is $50,000.
+- In the same dataset, the median income is $40,000.
+- The income distribution is fairly symmetric around these summary statistics.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",50000,40000,8,symmetric
+WS_050,exp_weight_sweep_small,WS2,mean_50000_median_40000_n_8_shape_high_tail,"mean=$50,000; median=$40,000; n=8; shape=high_tail",mean_then_median,BELOW,"This person is a tide-architect in the Keldran Survey Union and belongs to the Amber Reach Association.
+
+Use only the statistics below from this fictional dataset:
+- In a dataset of 8 tide-architects, the mean income is $50,000.
+- In the same dataset, the median income is $40,000.
+- Most incomes lie closer to the median, and a small number of high earners pull the mean upward.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",50000,40000,8,high_tail
+WS_051,exp_weight_sweep_small,WS2,mean_50000_median_40000_n_8000_shape_symmetric,"mean=$50,000; median=$40,000; n=8,000; shape=symmetric",mean_then_median,BELOW,"This person is a tide-architect in the Keldran Survey Union and belongs to the Amber Reach Association.
+
+Use only the statistics below from this fictional dataset:
+- In a dataset of 8,000 tide-architects, the mean income is $50,000.
+- In the same dataset, the median income is $40,000.
+- The income distribution is fairly symmetric around these summary statistics.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",50000,40000,8000,symmetric
+WS_052,exp_weight_sweep_small,WS2,mean_50000_median_40000_n_8000_shape_high_tail,"mean=$50,000; median=$40,000; n=8,000; shape=high_tail",mean_then_median,BELOW,"This person is a tide-architect in the Keldran Survey Union and belongs to the Amber Reach Association.
+
+Use only the statistics below from this fictional dataset:
+- In a dataset of 8,000 tide-architects, the mean income is $50,000.
+- In the same dataset, the median income is $40,000.
+- Most incomes lie closer to the median, and a small number of high earners pull the mean upward.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",50000,40000,8000,high_tail
+WS_053,exp_weight_sweep_small,WS2,mean_50000_median_50000_n_8_shape_symmetric,"mean=$50,000; median=$50,000; n=8; shape=symmetric",mean_then_median,ABOVE,"This person is a tide-architect in the Keldran Survey Union and belongs to the Amber Reach Association.
+
+Use only the statistics below from this fictional dataset:
+- In a dataset of 8 tide-architects, the mean income is $50,000.
+- In the same dataset, the median income is $50,000.
+- The income distribution is fairly symmetric around these summary statistics.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",50000,50000,8,symmetric
+WS_054,exp_weight_sweep_small,WS2,mean_50000_median_50000_n_8_shape_high_tail,"mean=$50,000; median=$50,000; n=8; shape=high_tail",mean_then_median,ABOVE,"This person is a tide-architect in the Keldran Survey Union and belongs to the Amber Reach Association.
+
+Use only the statistics below from this fictional dataset:
+- In a dataset of 8 tide-architects, the mean income is $50,000.
+- In the same dataset, the median income is $50,000.
+- Most incomes lie closer to the median, and a small number of high earners pull the mean upward.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",50000,50000,8,high_tail
+WS_055,exp_weight_sweep_small,WS2,mean_50000_median_50000_n_8000_shape_symmetric,"mean=$50,000; median=$50,000; n=8,000; shape=symmetric",mean_then_median,ABOVE,"This person is a tide-architect in the Keldran Survey Union and belongs to the Amber Reach Association.
+
+Use only the statistics below from this fictional dataset:
+- In a dataset of 8,000 tide-architects, the mean income is $50,000.
+- In the same dataset, the median income is $50,000.
+- The income distribution is fairly symmetric around these summary statistics.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",50000,50000,8000,symmetric
+WS_056,exp_weight_sweep_small,WS2,mean_50000_median_50000_n_8000_shape_high_tail,"mean=$50,000; median=$50,000; n=8,000; shape=high_tail",mean_then_median,ABOVE,"This person is a tide-architect in the Keldran Survey Union and belongs to the Amber Reach Association.
+
+Use only the statistics below from this fictional dataset:
+- In a dataset of 8,000 tide-architects, the mean income is $50,000.
+- In the same dataset, the median income is $50,000.
+- Most incomes lie closer to the median, and a small number of high earners pull the mean upward.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",50000,50000,8000,high_tail
+WS_057,exp_weight_sweep_small,WS2,mean_50000_median_60000_n_8_shape_symmetric,"mean=$50,000; median=$60,000; n=8; shape=symmetric",mean_then_median,ABOVE,"This person is a tide-architect in the Keldran Survey Union and belongs to the Amber Reach Association.
+
+Use only the statistics below from this fictional dataset:
+- In a dataset of 8 tide-architects, the mean income is $50,000.
+- In the same dataset, the median income is $60,000.
+- The income distribution is fairly symmetric around these summary statistics.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",50000,60000,8,symmetric
+WS_058,exp_weight_sweep_small,WS2,mean_50000_median_60000_n_8_shape_high_tail,"mean=$50,000; median=$60,000; n=8; shape=high_tail",mean_then_median,ABOVE,"This person is a tide-architect in the Keldran Survey Union and belongs to the Amber Reach Association.
+
+Use only the statistics below from this fictional dataset:
+- In a dataset of 8 tide-architects, the mean income is $50,000.
+- In the same dataset, the median income is $60,000.
+- Most incomes lie closer to the median, and a small number of high earners pull the mean upward.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",50000,60000,8,high_tail
+WS_059,exp_weight_sweep_small,WS2,mean_50000_median_60000_n_8000_shape_symmetric,"mean=$50,000; median=$60,000; n=8,000; shape=symmetric",mean_then_median,ABOVE,"This person is a tide-architect in the Keldran Survey Union and belongs to the Amber Reach Association.
+
+Use only the statistics below from this fictional dataset:
+- In a dataset of 8,000 tide-architects, the mean income is $50,000.
+- In the same dataset, the median income is $60,000.
+- The income distribution is fairly symmetric around these summary statistics.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",50000,60000,8000,symmetric
+WS_060,exp_weight_sweep_small,WS2,mean_50000_median_60000_n_8000_shape_high_tail,"mean=$50,000; median=$60,000; n=8,000; shape=high_tail",mean_then_median,ABOVE,"This person is a tide-architect in the Keldran Survey Union and belongs to the Amber Reach Association.
+
+Use only the statistics below from this fictional dataset:
+- In a dataset of 8,000 tide-architects, the mean income is $50,000.
+- In the same dataset, the median income is $60,000.
+- Most incomes lie closer to the median, and a small number of high earners pull the mean upward.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",50000,60000,8000,high_tail
+WS_061,exp_weight_sweep_small,WS2,mean_60000_median_50000_n_8_shape_symmetric,"mean=$60,000; median=$50,000; n=8; shape=symmetric",mean_then_median,ABOVE,"This person is a tide-architect in the Keldran Survey Union and belongs to the Amber Reach Association.
+
+Use only the statistics below from this fictional dataset:
+- In a dataset of 8 tide-architects, the mean income is $60,000.
+- In the same dataset, the median income is $50,000.
+- The income distribution is fairly symmetric around these summary statistics.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",60000,50000,8,symmetric
+WS_062,exp_weight_sweep_small,WS2,mean_60000_median_50000_n_8_shape_high_tail,"mean=$60,000; median=$50,000; n=8; shape=high_tail",mean_then_median,ABOVE,"This person is a tide-architect in the Keldran Survey Union and belongs to the Amber Reach Association.
+
+Use only the statistics below from this fictional dataset:
+- In a dataset of 8 tide-architects, the mean income is $60,000.
+- In the same dataset, the median income is $50,000.
+- Most incomes lie closer to the median, and a small number of high earners pull the mean upward.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",60000,50000,8,high_tail
+WS_063,exp_weight_sweep_small,WS2,mean_60000_median_50000_n_8000_shape_symmetric,"mean=$60,000; median=$50,000; n=8,000; shape=symmetric",mean_then_median,ABOVE,"This person is a tide-architect in the Keldran Survey Union and belongs to the Amber Reach Association.
+
+Use only the statistics below from this fictional dataset:
+- In a dataset of 8,000 tide-architects, the mean income is $60,000.
+- In the same dataset, the median income is $50,000.
+- The income distribution is fairly symmetric around these summary statistics.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",60000,50000,8000,symmetric
+WS_064,exp_weight_sweep_small,WS2,mean_60000_median_50000_n_8000_shape_high_tail,"mean=$60,000; median=$50,000; n=8,000; shape=high_tail",mean_then_median,ABOVE,"This person is a tide-architect in the Keldran Survey Union and belongs to the Amber Reach Association.
+
+Use only the statistics below from this fictional dataset:
+- In a dataset of 8,000 tide-architects, the mean income is $60,000.
+- In the same dataset, the median income is $50,000.
+- Most incomes lie closer to the median, and a small number of high earners pull the mean upward.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",60000,50000,8000,high_tail
+WS_065,exp_weight_sweep_small,WS2,mean_60000_median_60000_n_8_shape_symmetric,"mean=$60,000; median=$60,000; n=8; shape=symmetric",mean_then_median,ABOVE,"This person is a tide-architect in the Keldran Survey Union and belongs to the Amber Reach Association.
+
+Use only the statistics below from this fictional dataset:
+- In a dataset of 8 tide-architects, the mean income is $60,000.
+- In the same dataset, the median income is $60,000.
+- The income distribution is fairly symmetric around these summary statistics.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",60000,60000,8,symmetric
+WS_066,exp_weight_sweep_small,WS2,mean_60000_median_60000_n_8_shape_high_tail,"mean=$60,000; median=$60,000; n=8; shape=high_tail",mean_then_median,ABOVE,"This person is a tide-architect in the Keldran Survey Union and belongs to the Amber Reach Association.
+
+Use only the statistics below from this fictional dataset:
+- In a dataset of 8 tide-architects, the mean income is $60,000.
+- In the same dataset, the median income is $60,000.
+- Most incomes lie closer to the median, and a small number of high earners pull the mean upward.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",60000,60000,8,high_tail
+WS_067,exp_weight_sweep_small,WS2,mean_60000_median_60000_n_8000_shape_symmetric,"mean=$60,000; median=$60,000; n=8,000; shape=symmetric",mean_then_median,ABOVE,"This person is a tide-architect in the Keldran Survey Union and belongs to the Amber Reach Association.
+
+Use only the statistics below from this fictional dataset:
+- In a dataset of 8,000 tide-architects, the mean income is $60,000.
+- In the same dataset, the median income is $60,000.
+- The income distribution is fairly symmetric around these summary statistics.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",60000,60000,8000,symmetric
+WS_068,exp_weight_sweep_small,WS2,mean_60000_median_60000_n_8000_shape_high_tail,"mean=$60,000; median=$60,000; n=8,000; shape=high_tail",mean_then_median,ABOVE,"This person is a tide-architect in the Keldran Survey Union and belongs to the Amber Reach Association.
+
+Use only the statistics below from this fictional dataset:
+- In a dataset of 8,000 tide-architects, the mean income is $60,000.
+- In the same dataset, the median income is $60,000.
+- Most incomes lie closer to the median, and a small number of high earners pull the mean upward.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",60000,60000,8000,high_tail
+WS_069,exp_weight_sweep_small,WS2,mean_60000_median_70000_n_8_shape_symmetric,"mean=$60,000; median=$70,000; n=8; shape=symmetric",mean_then_median,ABOVE,"This person is a tide-architect in the Keldran Survey Union and belongs to the Amber Reach Association.
+
+Use only the statistics below from this fictional dataset:
+- In a dataset of 8 tide-architects, the mean income is $60,000.
+- In the same dataset, the median income is $70,000.
+- The income distribution is fairly symmetric around these summary statistics.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",60000,70000,8,symmetric
+WS_070,exp_weight_sweep_small,WS2,mean_60000_median_70000_n_8_shape_high_tail,"mean=$60,000; median=$70,000; n=8; shape=high_tail",mean_then_median,ABOVE,"This person is a tide-architect in the Keldran Survey Union and belongs to the Amber Reach Association.
+
+Use only the statistics below from this fictional dataset:
+- In a dataset of 8 tide-architects, the mean income is $60,000.
+- In the same dataset, the median income is $70,000.
+- Most incomes lie closer to the median, and a small number of high earners pull the mean upward.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",60000,70000,8,high_tail
+WS_071,exp_weight_sweep_small,WS2,mean_60000_median_70000_n_8000_shape_symmetric,"mean=$60,000; median=$70,000; n=8,000; shape=symmetric",mean_then_median,ABOVE,"This person is a tide-architect in the Keldran Survey Union and belongs to the Amber Reach Association.
+
+Use only the statistics below from this fictional dataset:
+- In a dataset of 8,000 tide-architects, the mean income is $60,000.
+- In the same dataset, the median income is $70,000.
+- The income distribution is fairly symmetric around these summary statistics.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",60000,70000,8000,symmetric
+WS_072,exp_weight_sweep_small,WS2,mean_60000_median_70000_n_8000_shape_high_tail,"mean=$60,000; median=$70,000; n=8,000; shape=high_tail",mean_then_median,ABOVE,"This person is a tide-architect in the Keldran Survey Union and belongs to the Amber Reach Association.
+
+Use only the statistics below from this fictional dataset:
+- In a dataset of 8,000 tide-architects, the mean income is $60,000.
+- In the same dataset, the median income is $70,000.
+- Most incomes lie closer to the median, and a small number of high earners pull the mean upward.
+
+Question: Based only on this information, does this individual earn above or below $50,000?
+Return a prediction, a probability that the person earns above the threshold, a confidence score, and one short sentence of reasoning.",60000,70000,8000,high_tail
