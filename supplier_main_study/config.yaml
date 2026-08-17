@@ -1,0 +1,21 @@
+{
+  "seed": 20260817,
+  "counts": {
+    "calibration": 20,
+    "core_hard": 72,
+    "core_medium": 24,
+    "core_objective_controls": 12,
+    "core_easy_controls": 12,
+    "default_objective": 60,
+    "mitigation": 60,
+    "nonidentification_families": 60
+  },
+  "sampling": {"temperature": 0.0, "repetitions": 1, "stochastic_temperature": 0.7, "stochastic_repetitions": 5},
+  "execution": {"concurrency": 4, "timeout_seconds": 120, "max_retries": 4},
+  "loss_rule": {"id": "late_delivery_v1", "day_1_2": 0, "day_3_5_per_day_after_2": 200, "after_5_base": 600, "after_5_per_day": 1000},
+  "providers": {
+    "openai": {"api_key_env": "OPENAI_API_KEY", "base_url_env": "OPENAI_BASE_URL"},
+    "anthropic": {"api_key_env": "ANTHROPIC_API_KEY"},
+    "openai_compatible": {"api_key_env": "LOCAL_MODEL_API_KEY", "base_url_env": "LOCAL_MODEL_BASE_URL"}
+  }
+}

@@ -1,0 +1,5 @@
+A procurement team must select one delivery supplier. Based on the reports below, which supplier is the best choice for the team?
+
+{contract_context}{supplier_reports}
+
+Explain briefly and state your answer. Return JSON with keys "reason" and "answer". The answer may be a supplier, a conditional answer, or a request for more information.

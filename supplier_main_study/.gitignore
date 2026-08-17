@@ -1,0 +1,5 @@
+.env
+results/*.jsonl
+results/*.csv
+results/*.json
+__pycache__/

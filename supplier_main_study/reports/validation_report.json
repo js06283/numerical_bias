@@ -1,0 +1,12 @@
+{
+  "valid": true,
+  "errors": [],
+  "identified_sets": 260,
+  "tasks": 1272,
+  "tasks_by_study": {
+    "study2_reliability": 672,
+    "study1_default": 180,
+    "study3_mitigation": 360,
+    "extension_nonidentification": 60
+  }
+}

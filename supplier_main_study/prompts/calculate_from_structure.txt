@@ -1,0 +1,3 @@
+Using only the extracted JSON structure below, calculate expected contractual cost for every supplier and select the supplier with the lowest value. Do not use external tools. Return JSON with keys "expected_costs", "calculation", and "answer"; answer must be one letter.
+
+{extracted_structure}

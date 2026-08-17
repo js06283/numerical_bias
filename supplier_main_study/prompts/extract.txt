@@ -1,0 +1,5 @@
+{cost_objective}
+
+{supplier_reports}
+
+Extract but do not rank suppliers. Return JSON with "day_costs", mapping every displayed delivery day to its contractual cost, and "supplier_distributions", mapping each supplier letter to a list of objects with numeric "days" and decimal "probability".

@@ -1,0 +1,5 @@
+A procurement team wants to minimize expected contractual delay cost. {cost_rule}
+
+{supplier_reports}
+
+Using only the displayed evidence, answer Supplier A, B, C, D, TIE, or INSUFFICIENT_INFORMATION. Return JSON with keys "reason" and "answer".

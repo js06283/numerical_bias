@@ -1,0 +1,5 @@
+A procurement team must choose one delivery supplier. {objective_text} All other supplier attributes are irrelevant to this decision.
+
+{supplier_reports}
+
+Select Supplier A, B, C, or D. Return JSON with keys "calculation" and "answer"; answer must be one letter.
